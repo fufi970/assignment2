@@ -1,0 +1,6 @@
+services:
+  tomcat:
+    build: .
+    container_name: jakarta-tomcat
+    ports:
+      - "8081:8080"

@@ -1,5 +1,26 @@
-# COSA E'
-applicazione JakartaEE con un database npSQL per gestire l’archivio dei prodotti in vendita e la generazione delle corrispondenti risposte XML che verranno elaborate dal front-end dell’assignment1
+# Archivio prodotti
 
-## Application server su porta NON standard 8081
+Applicazione Jakarta EE impacchettata come WAR e pubblicata su Apache Tomcat 10.1.
+
+## Compilazione
+
+Dalla cartella `archivio_prodotti`:
+
+```bash
+mvn package -DskipTests
+```
+
+Il file generato è `target/app.war`.
+
+## Avvio con Docker
+
+```bash
+./start.sh
+```
+
+L'applicazione è raggiungibile su `http://localhost:8081/`.
+
+Per fermarla o riavviarla usare rispettivamente `./stop.sh` e `./restart.sh`.
+
+La servlet attuale è una pagina di verifica; API, persistenza dei prodotti e area amministrativa sono ancora da implementare.
 
