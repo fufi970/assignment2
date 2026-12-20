@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 380" width="1800" height="380" role="img" aria-labelledby="title">
+  <title id="title">CasaViva</title>
+  <rect width="2500" height="380" fill="#2f6aa5"/>
+
+  <!-- Casa stilizzata -->
+  <path d="M22 342V174L215 30l193 144v168" fill="none" stroke="#fff" stroke-width="58" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M158 342V242c0-32 26-58 58-58s58 26 58 58v100Z" fill="#ffd79f"/>
+
+  <!-- Scritta -->
+  <text x="500" y="300" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="315" font-weight="700" letter-spacing="-14">Casa</text>
+  <text x="1190" y="300" fill="#ffd79f" font-family="Arial, Helvetica, sans-serif" font-size="315" font-weight="700" letter-spacing="-14">Viva</text>
+</svg>

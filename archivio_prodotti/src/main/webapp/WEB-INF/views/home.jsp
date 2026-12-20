@@ -2,7 +2,8 @@
 <!DOCTYPE html><html lang="it"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Casa Viva | Gestionale prodotti</title><link rel="stylesheet" href="${pageContext.request.contextPath}/static/css/style.css"></head>
 <body class="dashboard">
 <header class="site-header">
-    <div class="bar"><a class="brand" href="${pageContext.request.contextPath}/"><span class="brand-name">Casa <span>Viva</span></span></a>
+    <div class="bar"><a class="brand" href="${pageContext.request.contextPath}/" aria-label="Casa Viva home"><img src="${pageContext.request.contextPath}/static/images/casaviva_logo_con_scritta.svg" alt="Casa Viva"></a>
+        <p class="header-context">Gestione archivio prodotti</p>
         <form class="search" action="${pageContext.request.contextPath}/prodotti/" method="get" role="search"><label
                 class="sr-only" for="product-search">Cerca prodotti</label><input id="product-search" name="q"
                                                                                   type="search"
@@ -16,11 +17,13 @@
         <button class="sidebar-toggle" id="sidebar-toggle" type="button" aria-controls="sidebar" aria-expanded="true">
             <span aria-hidden="true">☰</span> Nascondi menu
         </button>
-        <nav aria-label="Menu principale"><a class="active" href="${pageContext.request.contextPath}/">Dashboard</a><a
-                href="${pageContext.request.contextPath}/prodotti/">Tutti i prodotti</a><a
-                href="${pageContext.request.contextPath}/prodotti/marca/CasaViva%20Tech">Marche</a><a
-                href="${pageContext.request.contextPath}/prodotti/nuovo">Nuovo prodotto</a><a
-                href="${pageContext.request.contextPath}/testdb">Stato database</a></nav>
+        <nav aria-label="Menu principale">
+            <a class="active" href="${pageContext.request.contextPath}/">Home</a>
+            <a href="${pageContext.request.contextPath}/prodotti/">Tutti i prodotti</a>
+            <a href="${pageContext.request.contextPath}/marche">Marche</a>
+            <a href="${pageContext.request.contextPath}/dashboard">Dashboard</a>
+            <a href="${pageContext.request.contextPath}/status">Stato sistema</a>
+        </nav>
     </aside>
     <main class="main dashboard-main">
         <div class="page-heading">
@@ -34,7 +37,7 @@
             <article class="dashboard-card"><span class="card-label">Gestione</span><strong>Aggiungi prodotto</strong><a
                     href="${pageContext.request.contextPath}/prodotti/nuovo">Inserisci un nuovo articolo →</a></article>
             <article class="dashboard-card"><span class="card-label">Sistema</span><strong>Database</strong><a
-                    href="${pageContext.request.contextPath}/testdb">Verifica connessione →</a></article>
+                    href="${pageContext.request.contextPath}/status">Stato sistema →</a></article>
         </section>
     </main>
 </div>

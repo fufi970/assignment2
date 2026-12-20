@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" role="img" aria-labelledby="title desc">
+  <title id="title">CasaViva - simbolo casa</title>
+  <desc id="desc">Icona stilizzata di una casa con porta su sfondo blu.</desc>
+  <rect width="300" height="300" fill="#2f6aa5"/>
+  <path d="M21 265V104L150 12l129 92v161" fill="none" stroke="#fff" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M110 265v-80c0-22 18-40 40-40s40 18 40 40v80" fill="#ffd79f"/>
+</svg>
