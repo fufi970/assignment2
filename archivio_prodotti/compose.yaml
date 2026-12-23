@@ -4,3 +4,13 @@ services:
     container_name: jakarta-tomcat
     ports:
       - "8081:8080"
+    volumes:
+      - ./config/mongodb.properties:/run/secrets/mongodb.properties:ro
+    networks:
+      - default
+      - mongo-network
+
+networks:
+  mongo-network:
+    name: casaviva-net
+    external: true
