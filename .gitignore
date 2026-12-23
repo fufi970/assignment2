@@ -1,0 +1,33 @@
+# Output generato da Maven
+target/
+
+# Cache e file temporanei Maven
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+
+# Sistemi operativi
+.DS_Store
+Thumbs.db
+Desktop.ini
+*:Zone.Identifier
+
+# Log e file temporanei
+*.log
+*.tmp
+*.swp
+*.swo
+
+# File locali con credenziali o configurazioni non condivisibili
+.env
+.env.*
+!.env.example
+
+/config/
