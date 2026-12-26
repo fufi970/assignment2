@@ -3,7 +3,8 @@ package it.fufitech.repository;
 import com.mongodb.client.MongoCollection;
 import com.mongodb.client.MongoDatabase;
 import com.mongodb.client.model.Filters;
-import it.fufitech.MongoClientProvider;
+import com.mongodb.client.model.Updates;
+import it.fufitech.config.MongoClientProvider;
 import it.fufitech.models.Prodotto;
 import org.bson.Document;
 import org.bson.conversions.Bson;
@@ -45,10 +46,9 @@ public class ProdottoRepository {
         }
 
         if (nome != null && !nome.isBlank()) {
-            criteri.add(Filters.regex(
-                    "nome|descrizione",
-                    ".*" + regexEscape(nome.trim()) + ".*",
-                    "i"
+            criteri.add(Filters.or(
+                    Filters.regex("nome", regexEscape(nome.trim()), "i"),
+                    Filters.regex("descrizione", regexEscape(nome.trim()), "i")
             ));
         }
 
@@ -75,6 +75,40 @@ public class ProdottoRepository {
         }
 
         return prodotti;
+    }
+
+    public Prodotto trovaPerId(ObjectId id) {
+        Document document = collection.find(Filters.eq("_id", id)).first();
+        return document == null ? null : toProdotto(document);
+    }
+
+    public void inserisci(Prodotto prodotto) {
+        Document document = new Document("_id", prodotto.getId())
+                .append("nome", prodotto.getNome())
+                .append("descrizione", prodotto.getDescrizione())
+                .append("prezzo", prodotto.getPrezzo())
+                .append("marca", prodotto.getMarca())
+                .append("immagine", prodotto.getImmagine())
+                .append("disponibilita", prodotto.getDisponibilita());
+        collection.insertOne(document);
+    }
+
+    public void aggiorna(Prodotto prodotto) {
+        collection.updateOne(
+                Filters.eq("_id", prodotto.getId()),
+                Updates.combine(
+                        Updates.set("nome", prodotto.getNome()),
+                        Updates.set("descrizione", prodotto.getDescrizione()),
+                        Updates.set("prezzo", prodotto.getPrezzo()),
+                        Updates.set("marca", prodotto.getMarca()),
+                        Updates.set("immagine", prodotto.getImmagine()),
+                        Updates.set("disponibilita", prodotto.getDisponibilita())
+                )
+        );
+    }
+
+    public void elimina(ObjectId id) {
+        collection.deleteOne(Filters.eq("_id", id));
     }
 
     private Prodotto toProdotto(Document document) {

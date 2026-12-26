@@ -18,19 +18,15 @@
             <a class="btn" href="${pageContext.request.contextPath}/prodotti/">Vai al catalogo</a></div>
         <section class="dashboard-cards" aria-label="Riepilogo catalogo">
             <article class="dashboard-card"><strong>Prodotti</strong><a
-                    href="${pageContext.request.contextPath}/prodotti/">Visualizza elenco →</a></article>
-            <article class="dashboard-card"><span class="card-label">Gestione</span><strong>Aggiungi prodotto</strong><a
-                    href="${pageContext.request.contextPath}/prodotti/nuovo">Inserisci un nuovo articolo →</a></article>
-            <article class="dashboard-card"><span class="card-label">Sistema</span><strong>Database</strong><a
-                    href="${pageContext.request.contextPath}/status">Stato sistema →</a></article>
+                    href="${pageContext.request.contextPath}/prodotti">Visualizza elenco →</a></article>
+            <article class="dashboard-card"><strong>Gestione Marche</strong><a
+                    href="${pageContext.request.contextPath}/prodotti/nuovo">Visualizza elenco</a></article>
+            <article class="dashboard-card"><strong>Dashboard prodotti</strong><a
+                    href="${pageContext.request.contextPath}/status">Stato prodotti →</a></article>
         </section>
         <section class="dashboard-cards" aria-label="Riepilogo catalogo">
-            <article class="dashboard-card"><span class="card-label">Catalogo</span><strong>Prodotti</strong><a
-                    href="${pageContext.request.contextPath}/prodotti/">Visualizza elenco →</a></article>
-            <article class="dashboard-card"><span class="card-label">Gestione</span><strong>Aggiungi prodotto</strong><a
-                    href="${pageContext.request.contextPath}/prodotti/nuovo">Inserisci un nuovo articolo →</a></article>
-            <article class="dashboard-card"><span class="card-label">Sistema</span><strong>Database</strong><a
-                    href="${pageContext.request.contextPath}/status">Stato sistema →</a></article>
+            <article class="dashboard-card"><strong>Stato sistema</strong><a
+                    href="${pageContext.request.contextPath}/prodotti/">Visualizza stato sistema →</a></article>
         </section>
     </main>
 </div>

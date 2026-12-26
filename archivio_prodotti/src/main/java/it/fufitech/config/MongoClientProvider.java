@@ -1,4 +1,4 @@
-package it.fufitech;
+package it.fufitech.config;
 import com.mongodb.client.MongoClient;
 import com.mongodb.client.MongoClients;
 

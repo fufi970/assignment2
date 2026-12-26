@@ -1,5 +1,6 @@
 <%@ page contentType="text/html; charset=UTF-8" pageEncoding="UTF-8" %>
 <%@ taglib prefix="c" uri="jakarta.tags.core" %>
+<%@ taglib prefix="fn" uri="jakarta.tags.functions" %>
 
 <!DOCTYPE html><html lang="it"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Casa Viva | Gestionale prodotti</title><link rel="stylesheet" href="${pageContext.request.contextPath}/static/css/style.css"></head>
 <body class="dashboard">
@@ -48,9 +49,15 @@
                     <label><input type="checkbox" name="disponibilita" value="Non disponibile" checked> Non disponibile</label>
                 </div>
             </fieldset>
-            <div>
-                <button type="submit">Cerca</button>
-                <button type="reset">Svuota campi</button>
+            <div class="product-search-actions">
+                <div>
+                    <button type="submit">Cerca</button>
+                    <button type="reset">Svuota campi</button>
+                </div>
+                <a class="btn product-new-button"
+                   href="${pageContext.request.contextPath}/prodotti/nuovo">
+                    Nuovo
+                </a>
             </div>
             <output id="preview" aria-live="polite"></output>
         </form>
@@ -99,7 +106,7 @@
                             <tr>
                                 <td>
                                     <code>
-                                        <c:out value="${prodotto.id}" />
+                                        ...<c:out value="${fn:substring(prodotto.id, 18, 24)}" />
                                     </code>
                                 </td>
                                 <td>
@@ -126,14 +133,14 @@
                                     <c:out value="${prodotto.disponibilita}" />
                                 </td>
                                 <td>
-                                    <button type="button"
-                                            disabled>
+                                    <a class="btn"
+                                       href="${pageContext.request.contextPath}/prodotti/dettaglio?id=<c:out value='${prodotto.id}' />">
                                         Visualizza
-                                    </button>
-                                    <button type="button"
-                                            disabled>
+                                    </a>
+                                    <a class="btn"
+                                       href="${pageContext.request.contextPath}/prodotti/modifica?id=<c:out value='${prodotto.id}' />">
                                         Modifica
-                                    </button>
+                                    </a>
                                 </td>
                             </tr>
                         </c:forEach>

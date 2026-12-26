@@ -1,4 +1,4 @@
-package it.fufitech;
+package it.fufitech.config;
 
 import java.io.IOException;
 import java.io.InputStream;

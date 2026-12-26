@@ -1,4 +1,4 @@
-package it.fufitech;
+package it.fufitech.config;
 
 import jakarta.servlet.ServletContextEvent;
 import jakarta.servlet.ServletContextListener;

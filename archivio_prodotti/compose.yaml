@@ -6,6 +6,7 @@ services:
       - "8081:8080"
     volumes:
       - ./config/mongodb.properties:/run/secrets/mongodb.properties:ro
+      - ./config/admin.properties:/run/secrets/admin.properties:ro
     networks:
       - default
       - mongo-network
