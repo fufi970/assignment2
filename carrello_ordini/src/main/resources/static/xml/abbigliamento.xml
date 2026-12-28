@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<prodotti categoria="abbigliamento">
+    <prodotto>
+        <id>101</id>
+        <nome>Maglione Alba</nome>
+        <descrizione>Maglione morbido in cotone dal taglio comodo.</descrizione>
+        <prezzo>39.90</prezzo>
+        <marca>CasaViva Wear</marca>
+        <immagine>immagini/maglione-alba.jpg</immagine>
+        <disponibilita>Non disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>102</id>
+        <nome>Camicia Linea</nome>
+        <descrizione>Camicia casual in tessuto leggero.</descrizione>
+        <prezzo>34.90</prezzo>
+        <marca>CasaViva Wear</marca>
+        <immagine>immagini/camicia-linea.jpg</immagine>
+        <disponibilita>Disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>103</id>
+        <nome>Giacca Urban</nome>
+        <descrizione>Giacca leggera dal design essenziale.</descrizione>
+        <prezzo>79.90</prezzo>
+        <marca>UrbanForma</marca>
+        <immagine>immagini/giacca-urban.jpg</immagine>
+        <disponibilita>Disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>104</id>
+        <nome>Jeans Comfort</nome>
+        <descrizione>Jeans elasticizzato con vestibilità regolare.</descrizione>
+        <prezzo>49.90</prezzo>
+        <marca>UrbanForma</marca>
+        <immagine>immagini/jeans-comfort.jpg</immagine>
+        <disponibilita>Disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>105</id>
+        <nome>Abito Serena</nome>
+        <descrizione>Abito fluido e leggero dalla linea elegante.</descrizione>
+        <prezzo>69.90</prezzo>
+        <marca>Serena Studio</marca>
+        <immagine>immagini/abito-serena.jpg</immagine>
+        <disponibilita>Disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>106</id>
+        <nome>Sneakers Passo</nome>
+        <descrizione>Sneakers casual con suola flessibile.</descrizione>
+        <prezzo>59.90</prezzo>
+        <marca>Passo Lab</marca>
+        <immagine>immagini/sneakers-passo.jpg</immagine>
+        <disponibilita>Disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>107</id>
+        <nome>Felpa Morbida</nome>
+        <descrizione>Felpa con cappuccio in cotone caldo.</descrizione>
+        <prezzo>44.90</prezzo>
+        <marca>CasaViva Wear</marca>
+        <immagine>immagini/felpa-morbida.jpg</immagine>
+        <disponibilita>Disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>108</id>
+        <nome>Cardigan Nuvola</nome>
+        <descrizione>Cardigan soffice e leggero da indossare a strati.</descrizione>
+        <prezzo>54.90</prezzo>
+        <marca>Serena Studio</marca>
+        <immagine>immagini/cardigan-nuvola.jpg</immagine>
+        <disponibilita>Disponibile</disponibilita>
+    </prodotto>
+</prodotti>

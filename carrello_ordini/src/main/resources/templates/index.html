@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="it" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width"/>
+    <link rel="stylesheet" th:href="@{/css/style.css}"/>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script th:src="@{/js/request.js}" defer></script>
+    <script th:src="@{/js/prodotti.js}" defer></script>
+    <title>CasaViva - rendi la tua casa più accogliente</title>
+</head>
+<body data-page="index">
+<div th:replace="~{fragments/header :: header}"></div>
+<main class="main">
+    <div class="home-grid">
+        <aside class="side">
+            <h2>Categorie</h2>
+            <nav>
+                <a href="#prodotti" data-category="abbigliamento">Abbigliamento</a>
+                <a href="#prodotti" data-category="decorazioni">Decorazioni</a>
+                <a href="#prodotti" data-category="elettronica">Elettronica</a>
+                <a href="#prodotti" data-category="lampade">Lampade</a>
+                <a href="#prodotti" data-category="libri">Libri</a>
+                <a href="#prodotti" data-category="sedute">Sedute</a>
+                <a href="#prodotti" data-category="tessili">Tessili</a>
+            </nav>
+        </aside>
+        <section>
+            <div class="products-heading">
+                <h2 id="prodotti">Prodotti della categoria abbigliamento</h2>
+                <button class="filter-button" type="button" aria-label="Ordina prodotti" aria-haspopup="dialog">
+                    <span aria-hidden="true">☷</span>
+                </button>
+            </div>
+            <div class="products">
+                <p class="products-status">Caricamento prodotti...</p>
+            </div>
+        </section>
+    </div>
+</main>
+<div class="product-dialog" role="dialog" aria-modal="true" aria-labelledby="product-dialog-title" aria-describedby="product-dialog-message" hidden>
+    <div class="product-dialog-content">
+        <button class="product-dialog-close" type="button" aria-label="Chiudi">&times;</button>
+        <h2 id="product-dialog-title"></h2>
+        <img id="product-dialog-image" alt=""/>
+        <p id="product-dialog-message"></p>
+        <p id="product-dialog-price"></p>
+        <p id="product-dialog-availability"></p>
+    </div>
+</div>
+<dialog class="filter-dialog" aria-labelledby="filter-dialog-title">
+    <h2 id="filter-dialog-title">Ordina prodotti</h2>
+    <form method="dialog" class="filter-form">
+        <label><input type="radio" name="sort" value="price-asc" checked/> Prezzo crescente</label>
+        <label><input type="radio" name="sort" value="price-desc"/> Prezzo decrescente</label>
+        <label><input type="radio" name="sort" value="name-asc"/> Nome alfabetico crescente</label>
+        <label><input type="radio" name="sort" value="name-desc"/> Nome alfabetico decrescente</label>
+        <div class="filter-actions">
+            <button type="submit" value="cancel">Annulla</button>
+            <button type="submit" value="apply">Applica</button>
+        </div>
+    </form>
+</dialog>
+<div th:replace="~{fragments/footer :: footer}"></div>
+</body>
+</html>

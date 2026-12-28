@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="it" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width"/>
+    <link rel="stylesheet" th:href="@{/css/style.css}"/>
+    <title>Registrazione - CasaViva</title>
+</head>
+<body>
+<div th:replace="~{fragments/header :: header}"></div>
+
+<main class="auth">
+    <h1>Registrati</h1>
+    <form th:action="@{/registrazione}" th:object="${registrazioneForm}" method="post">
+        <div class="field-row">
+            <div class="field">
+                <label>Nome *</label>
+                <input th:field="*{nome}" required/>
+            </div>
+            <div class="field">
+                <label>Cognome *</label>
+                <input th:field="*{cognome}" required/>
+            </div>
+        </div>
+        <div class="field">
+            <label>Email *</label>
+            <input th:field="*{email}" type="email" required/>
+        </div>
+        <div class="field">
+            <label>Password (minimo 8 caratteri) *</label>
+            <input th:field="*{password}" type="password" minlength="8" required/>
+        </div>
+        <button>Crea account</button>
+        <div class="registration-message error" th:if="${errorMessages != null}">
+            <p th:each="error : ${errorMessages}" th:text="${error}"></p>
+        </div>
+    </form>
+    <p>
+        <a th:href="@{/login}">Torna al login</a> ·
+        <a th:href="@{/index.html}">Torna alla home</a>
+    </p>
+</main>
+
+<div th:replace="~{fragments/footer :: footer}"></div>
+</body>
+</html>

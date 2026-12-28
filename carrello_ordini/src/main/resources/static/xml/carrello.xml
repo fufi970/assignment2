@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<carrello>
+    <elemento>
+        <idProdotto>1</idProdotto>
+        <nome>Lampada Alba</nome>
+        <prezzoUnitario>49.90</prezzoUnitario>
+        <quantita>1</quantita>
+        <immagine>immagini/lampada-alba.jpg</immagine>
+    </elemento>
+    <elemento>
+        <idProdotto>2</idProdotto>
+        <nome>Vaso Terra</nome>
+        <prezzoUnitario>29.00</prezzoUnitario>
+        <quantita>1</quantita>
+        <immagine>immagini/vaso-terra.jpg</immagine>
+    </elemento>
+    <elemento>
+        <idProdotto>3</idProdotto>
+        <nome>Sedia Nido</nome>
+        <prezzoUnitario>89.00</prezzoUnitario>
+        <quantita>1</quantita>
+        <immagine>immagini/sedia-nido.jpg</immagine>
+    </elemento>
+    <elemento>
+        <idProdotto>4</idProdotto>
+        <nome>Plaid Nuvola</nome>
+        <prezzoUnitario>39.90</prezzoUnitario>
+        <quantita>1</quantita>
+        <immagine>immagini/plaid-nuvola.jpg</immagine>
+    </elemento>
+</carrello>

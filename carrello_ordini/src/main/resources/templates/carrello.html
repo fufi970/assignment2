@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="it" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width"/>
+    <link rel="stylesheet" th:href="@{/css/style.css}"/>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script th:src="@{/js/request.js}" defer></script>
+    <script th:src="@{/js/carrello.js}" defer></script>
+    <title>Carrello - CasaViva</title>
+</head>
+<body>
+<div th:replace="~{fragments/header :: header}"></div>
+<main class="main">
+    <h1>Il tuo carrello</h1>
+    <div class="layout">
+        <section>
+            <div id="cart-products">
+                <p>Caricamento prodotti...</p>
+            </div>
+            <a th:href="@{/index.html}">Continua a fare acquisti</a>
+        </section>
+        <aside class="summary">
+            <h2>Totale provvisorio</h2>
+            <div data-subtotals></div>
+            <div class="row">
+                <span>Totale</span>
+                <strong data-total>€ 78,90</strong>
+            </div>
+            <a class="btn" th:href="@{/checkout.html}">Vai al checkout</a>
+        </aside>
+    </div>
+</main>
+<div th:replace="~{fragments/footer :: footer}"></div>
+</body>
+</html>

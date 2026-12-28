@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<prodotti categoria="elettronica">
+    <prodotto>
+        <id>1</id>
+        <nome>Smartphone Nova</nome>
+        <descrizione>Smartphone con display ad alta risoluzione e fotocamera avanzata.</descrizione>
+        <prezzo>499.99</prezzo>
+        <marca>CasaViva Tech</marca>
+        <immagine>immagini/smartphone.jpg</immagine>
+        <disponibilita>Non disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>2</id>
+        <nome>Cuffie AirSound</nome>
+        <descrizione>Cuffie wireless con cancellazione del rumore e autonomia prolungata.</descrizione>
+        <prezzo>89.90</prezzo>
+        <marca>SoundViva</marca>
+        <immagine>immagini/cuffie.jpg</immagine>
+        <disponibilita>Non disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>3</id>
+        <nome>Tablet Vista 10</nome>
+        <descrizione>Tablet leggero con schermo da 10 pollici, ideale per studio e intrattenimento.</descrizione>
+        <prezzo>249.90</prezzo>
+        <marca>CasaViva Tech</marca>
+        <immagine>immagini/tablet.jpg</immagine>
+        <disponibilita>Disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>4</id>
+        <nome>Smartwatch Move</nome>
+        <descrizione>Orologio intelligente per notifiche, attività fisica e monitoraggio del benessere.</descrizione>
+        <prezzo>129.00</prezzo>
+        <marca>MoveLab</marca>
+        <immagine>immagini/smartwatch.jpg</immagine>
+        <disponibilita>Disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>5</id>
+        <nome>Altoparlante Echo Mini</nome>
+        <descrizione>Altoparlante Bluetooth compatto con suono nitido e autonomia di lunga durata.</descrizione>
+        <prezzo>59.90</prezzo>
+        <marca>SoundViva</marca>
+        <immagine>immagini/altoparlante.jpg</immagine>
+        <disponibilita>Disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>6</id>
+        <nome>Fotocamera Focus</nome>
+        <descrizione>Fotocamera digitale compatta per immagini dettagliate e video fluidi.</descrizione>
+        <prezzo>379.00</prezzo>
+        <marca>FocusLab</marca>
+        <immagine>immagini/fotocamera.jpg</immagine>
+        <disponibilita>Disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>7</id>
+        <nome>Robot Aspirapolvere Zen</nome>
+        <descrizione>Robot aspirapolvere programmabile per una pulizia automatica e silenziosa.</descrizione>
+        <prezzo>229.00</prezzo>
+        <marca>ZenHome</marca>
+        <immagine>immagini/robot-aspirapolvere.jpg</immagine>
+        <disponibilita>Disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>8</id>
+        <nome>Frullatore Mix Pro</nome>
+        <descrizione>Frullatore potente con contenitore in vetro e controllo a più velocità.</descrizione>
+        <prezzo>79.90</prezzo>
+        <marca>ZenHome</marca>
+        <immagine>immagini/frullatore.jpg</immagine>
+        <disponibilita>Disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>9</id>
+        <nome>Macchina da caffè Aroma</nome>
+        <descrizione>Macchina compatta per espresso, dal design elegante e dall'utilizzo intuitivo.</descrizione>
+        <prezzo>149.90</prezzo>
+        <marca>AromaLab</marca>
+        <immagine>immagini/macchina-caffe.jpg</immagine>
+        <disponibilita>Disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>10</id>
+        <nome>Hub USB Connect</nome>
+        <descrizione>Hub multiporta per collegare facilmente periferiche e accessori al computer.</descrizione>
+        <prezzo>34.90</prezzo>
+        <marca>CasaViva Tech</marca>
+        <immagine>immagini/hub-usb.jpg</immagine>
+        <disponibilita>Disponibile</disponibilita>
+    </prodotto>
+</prodotti>

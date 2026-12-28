@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<prodotti categoria="lampade">
+    <prodotto>
+        <id>301</id>
+        <nome>Lampada Alba</nome>
+        <descrizione>Lampada da tavolo con luce calda e base in ceramica chiara.</descrizione>
+        <prezzo>49.90</prezzo>
+        <marca>CasaViva Light</marca>
+        <immagine>immagini/lampada-alba.jpg</immagine>
+        <disponibilita>Disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>302</id>
+        <nome>Lampada Luna</nome>
+        <descrizione>Lampada da comodino dal design morbido e luce regolabile.</descrizione>
+        <prezzo>39.90</prezzo>
+        <marca>CasaViva Light</marca>
+        <immagine>immagini/lampada-luna.jpg</immagine>
+        <disponibilita>Disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>303</id>
+        <nome>Lampada Arco</nome>
+        <descrizione>Lampada da terra con struttura ad arco e paralume orientabile.</descrizione>
+        <prezzo>89.00</prezzo>
+        <marca>Forma Luce</marca>
+        <immagine>immagini/lampada-arco.jpg</immagine>
+        <disponibilita>Disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>304</id>
+        <nome>Lampada Nido</nome>
+        <descrizione>Lampada decorativa in materiali naturali, ideale per ambienti accoglienti.</descrizione>
+        <prezzo>54.90</prezzo>
+        <marca>Forma Luce</marca>
+        <immagine>immagini/lampada-nido.jpg</immagine>
+        <disponibilita>Disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>305</id>
+        <nome>Lampada Nordica</nome>
+        <descrizione>Lampada da tavolo minimalista con finitura opaca e luce diffusa.</descrizione>
+        <prezzo>44.90</prezzo>
+        <marca>Nord Home</marca>
+        <immagine>immagini/lampada-nordica.jpg</immagine>
+        <disponibilita>Disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>306</id>
+        <nome>Lampada Sfera</nome>
+        <descrizione>Lampada a sospensione con diffusore sferico e stile contemporaneo.</descrizione>
+        <prezzo>69.90</prezzo>
+        <marca>Nord Home</marca>
+        <immagine>immagini/lampada-sfera.jpg</immagine>
+        <disponibilita>Non disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>307</id>
+        <nome>Lampada Linea</nome>
+        <descrizione>Lampada da scrivania orientabile con illuminazione uniforme.</descrizione>
+        <prezzo>34.90</prezzo>
+        <marca>Studio Light</marca>
+        <immagine>immagini/lampada-linea.jpg</immagine>
+        <disponibilita>Non disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>308</id>
+        <nome>Lampada Tramonto</nome>
+        <descrizione>Lampada d'atmosfera con tonalità calde per creare un ambiente rilassante.</descrizione>
+        <prezzo>59.90</prezzo>
+        <marca>Studio Light</marca>
+        <immagine>immagini/lampada-tramonto.jpg</immagine>
+        <disponibilita>Disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>309</id>
+        <nome>Lampada Corteccia</nome>
+        <descrizione>Lampada con base effetto legno e paralume in tessuto naturale.</descrizione>
+        <prezzo>74.90</prezzo>
+        <marca>CasaViva Light</marca>
+        <immagine>immagini/lampada-corteccia.jpg</immagine>
+        <disponibilita>Disponibile</disponibilita>
+    </prodotto>
+</prodotti>

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="it" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width"/>
+    <link rel="stylesheet" th:href="@{/css/style.css}"/>
+    <title>Privacy - CasaViva</title>
+</head>
+<body>
+<div th:replace="~{fragments/header :: header}"></div>
+<main class="main">
+    <h1>Privacy</h1>
+    <p>
+        CasaViva tratta i dati personali forniti dall’utente attraverso i
+        moduli di registrazione, accesso, acquisto e contatto nel rispetto del
+        Regolamento (UE) 2016/679 (GDPR). I dati sono utilizzati per gestire
+        l’account, elaborare gli ordini, rispondere alle richieste e migliorare
+        il servizio. I dati necessari alla gestione dell’ordine possono essere
+        comunicati ai fornitori incaricati della consegna e dei pagamenti,
+        limitatamente alle rispettive attività. I dati sono conservati per il
+        tempo necessario a fornire i servizi e ad adempiere agli obblighi di
+        legge. L’utente può chiedere accesso, rettifica, cancellazione,
+        limitazione o portabilità dei dati e può opporsi al trattamento,
+        scrivendo a privacy@casaviva.example. Questa pagina ha valore
+        informativo e non sostituisce una consulenza legale.
+    </p>
+    <p><a th:href="@{/index.html}">Continua a fare acquisti</a></p>
+</main>
+<div th:replace="~{fragments/footer :: footer}"></div>
+</body>
+</html>

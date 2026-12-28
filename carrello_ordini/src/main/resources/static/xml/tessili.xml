@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<prodotti categoria="tessili">
+    <prodotto>
+        <id>601</id>
+        <nome>Plaid Nuvola</nome>
+        <descrizione>Plaid morbido e caldo in tonalità crema, perfetto per il divano.</descrizione>
+        <prezzo>39.90</prezzo>
+        <marca>CasaViva Textile</marca>
+        <immagine>immagini/plaid-nuvola.jpg</immagine>
+        <disponibilita>Non disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>602</id>
+        <nome>Cuscino Aria</nome>
+        <descrizione>Cuscino decorativo con rivestimento soffice e colori neutri.</descrizione>
+        <prezzo>18.90</prezzo>
+        <marca>CasaViva Textile</marca>
+        <immagine>immagini/cuscino-aria.jpg</immagine>
+        <disponibilita>Non disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>603</id>
+        <nome>Tenda Luce</nome>
+        <descrizione>Tenda leggera e filtrante per illuminare gli ambienti con delicatezza.</descrizione>
+        <prezzo>32.90</prezzo>
+        <marca>Forma Tessile</marca>
+        <immagine>immagini/tenda-luce.jpg</immagine>
+        <disponibilita>Disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>604</id>
+        <nome>Tappeto Calma</nome>
+        <descrizione>Tappeto morbido a pelo corto, adatto al soggiorno e alla camera.</descrizione>
+        <prezzo>79.90</prezzo>
+        <marca>Forma Tessile</marca>
+        <immagine>immagini/tappeto-calma.jpg</immagine>
+        <disponibilita>Non disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>605</id>
+        <nome>Coperta Rifugio</nome>
+        <descrizione>Coperta calda e avvolgente con trama elegante e resistente.</descrizione>
+        <prezzo>49.90</prezzo>
+        <marca>Materia Home</marca>
+        <immagine>immagini/coperta-rifugio.jpg</immagine>
+        <disponibilita>Disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>606</id>
+        <nome>Tovaglia Natura</nome>
+        <descrizione>Tovaglia in tessuto naturale per apparecchiare la tavola con semplicità.</descrizione>
+        <prezzo>29.90</prezzo>
+        <marca>Materia Home</marca>
+        <immagine>immagini/tovaglia-natura.jpg</immagine>
+        <disponibilita>Disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>607</id>
+        <nome>Set Asciugamani</nome>
+        <descrizione>Set di asciugamani morbidi e assorbenti per il bagno.</descrizione>
+        <prezzo>24.90</prezzo>
+        <marca>CasaViva Textile</marca>
+        <immagine>immagini/set-asciugamani.jpg</immagine>
+        <disponibilita>Disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>608</id>
+        <nome>Runner Tavola</nome>
+        <descrizione>Runner decorativo in tessuto naturale per una tavola curata.</descrizione>
+        <prezzo>16.90</prezzo>
+        <marca>Forma Tessile</marca>
+        <immagine>immagini/runner-tavola.jpg</immagine>
+        <disponibilita>Disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>609</id>
+        <nome>Federa Sogno</nome>
+        <descrizione>Federa in cotone morbido con chiusura pratica e finitura raffinata.</descrizione>
+        <prezzo>12.90</prezzo>
+        <marca>Materia Home</marca>
+        <immagine>immagini/federa-sogno.jpg</immagine>
+        <disponibilita>Disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>610</id>
+        <nome>Strofinacci Cucina</nome>
+        <descrizione>Set di strofinacci resistenti e assorbenti per la cucina quotidiana.</descrizione>
+        <prezzo>14.90</prezzo>
+        <marca>CasaViva Textile</marca>
+        <immagine>immagini/strofinacci-cucina.jpg</immagine>
+        <disponibilita>Disponibile</disponibilita>
+    </prodotto>
+</prodotti>

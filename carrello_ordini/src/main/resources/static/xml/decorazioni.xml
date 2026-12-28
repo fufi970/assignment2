@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<prodotti categoria="decorazioni">
+    <prodotto>
+        <id>401</id>
+        <nome>Vaso Terra</nome>
+        <descrizione>Vaso decorativo in ceramica color terracotta, dal gusto naturale.</descrizione>
+        <prezzo>29.00</prezzo>
+        <marca>CasaViva Home</marca>
+        <immagine>immagini/vaso-terra.jpg</immagine>
+        <disponibilita>Disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>402</id>
+        <nome>Specchio Riflessi</nome>
+        <descrizione>Specchio da parete con cornice sottile e finitura elegante.</descrizione>
+        <prezzo>59.90</prezzo>
+        <marca>CasaViva Home</marca>
+        <immagine>immagini/specchio-riflessi.jpg</immagine>
+        <disponibilita>Disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>403</id>
+        <nome>Orologio Parete</nome>
+        <descrizione>Orologio da parete minimalista con numeri essenziali e lancette silenziose.</descrizione>
+        <prezzo>34.90</prezzo>
+        <marca>Forma Casa</marca>
+        <immagine>immagini/orologio-parete.jpg</immagine>
+        <disponibilita>Disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>404</id>
+        <nome>Candela Bosco</nome>
+        <descrizione>Candela profumata in contenitore di vetro con note calde e legnose.</descrizione>
+        <prezzo>16.90</prezzo>
+        <marca>Forma Casa</marca>
+        <immagine>immagini/candela-bosco.jpg</immagine>
+        <disponibilita>Disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>405</id>
+        <nome>Vaso Sasso</nome>
+        <descrizione>Piccolo vaso decorativo dalle forme morbide, ideale per mensole e tavoli.</descrizione>
+        <prezzo>24.90</prezzo>
+        <marca>Materia Design</marca>
+        <immagine>immagini/vaso-sasso.jpg</immagine>
+        <disponibilita>Disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>406</id>
+        <nome>Scultura Equilibrio</nome>
+        <descrizione>Elemento decorativo astratto in metallo, perfetto per ambienti contemporanei.</descrizione>
+        <prezzo>44.90</prezzo>
+        <marca>Materia Design</marca>
+        <immagine>immagini/scultura-equilibrio.jpg</immagine>
+        <disponibilita>Non disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>407</id>
+        <nome>Portafoto Ricordi</nome>
+        <descrizione>Portafoto da tavolo in legno chiaro per custodire i tuoi momenti preferiti.</descrizione>
+        <prezzo>19.90</prezzo>
+        <marca>CasaViva Home</marca>
+        <immagine>immagini/portafoto-ricordi.jpg</immagine>
+        <disponibilita>Non disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>408</id>
+        <nome>Ciotola Armonia</nome>
+        <descrizione>Ciotola decorativa in ceramica smaltata per piccoli oggetti o composizioni.</descrizione>
+        <prezzo>27.90</prezzo>
+        <marca>Forma Casa</marca>
+        <immagine>immagini/ciotola-armonia.jpg</immagine>
+        <disponibilita>Disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>409</id>
+        <nome>Decorazione Foglia</nome>
+        <descrizione>Decorazione da parete ispirata alle forme della natura, con finitura dorata.</descrizione>
+        <prezzo>31.90</prezzo>
+        <marca>Materia Design</marca>
+        <immagine>immagini/decorazione-foglia.jpg</immagine>
+        <disponibilita>Disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>410</id>
+        <nome>Centrotavola Nuvola</nome>
+        <descrizione>Centrotavola dalle linee organiche per aggiungere carattere alla sala da pranzo.</descrizione>
+        <prezzo>38.90</prezzo>
+        <marca>CasaViva Home</marca>
+        <immagine>immagini/centrotavola-nuvola.jpg</immagine>
+        <disponibilita>Disponibile</disponibilita>
+    </prodotto>
+</prodotti>

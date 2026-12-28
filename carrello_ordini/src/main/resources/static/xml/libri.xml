@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<prodotti categoria="libri">
+    <prodotto>
+        <id>201</id>
+        <nome>Il giardino delle stelle</nome>
+        <descrizione>Un romanzo di formazione ambientato tra amicizia, memoria e nuovi inizi.</descrizione>
+        <prezzo>14.90</prezzo>
+        <marca>Edizioni Aurora</marca>
+        <immagine>immagini/il-giardino-delle-stelle.jpg</immagine>
+        <disponibilita>Disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>202</id>
+        <nome>La casa sul lago</nome>
+        <descrizione>Un racconto misterioso tra segreti di famiglia e paesaggi incantati.</descrizione>
+        <prezzo>16.50</prezzo>
+        <marca>Edizioni Aurora</marca>
+        <immagine>immagini/la-casa-sul-lago.jpg</immagine>
+        <disponibilita>Disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>203</id>
+        <nome>Viaggio nel tempo</nome>
+        <descrizione>Un'avventura fantastica attraverso epoche lontane e mondi sorprendenti.</descrizione>
+        <prezzo>18.90</prezzo>
+        <marca>Orizzonte Libri</marca>
+        <immagine>immagini/viaggio-nel-tempo.jpg</immagine>
+        <disponibilita>Disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>204</id>
+        <nome>Ricette di stagione</nome>
+        <descrizione>Idee semplici e gustose per cucinare con ingredienti freschi tutto l'anno.</descrizione>
+        <prezzo>22.00</prezzo>
+        <marca>Casa Editrice Verde</marca>
+        <immagine>immagini/ricette-di-stagione.jpg</immagine>
+        <disponibilita>Non disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>205</id>
+        <nome>Il piccolo esploratore</nome>
+        <descrizione>Un libro illustrato per scoprire natura, animali e meraviglie del mondo.</descrizione>
+        <prezzo>12.90</prezzo>
+        <marca>Storie Bimbi</marca>
+        <immagine>immagini/il-piccolo-esploratore.jpg</immagine>
+        <disponibilita>Non disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>206</id>
+        <nome>Atlante del mondo</nome>
+        <descrizione>Atlante illustrato con mappe, curiosità e informazioni sui paesi del mondo.</descrizione>
+        <prezzo>24.90</prezzo>
+        <marca>Orizzonte Libri</marca>
+        <immagine>immagini/atlante-del-mondo.jpg</immagine>
+        <disponibilita>Disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>207</id>
+        <nome>Manuale di fotografia</nome>
+        <descrizione>Guida pratica per imparare composizione, luce e tecniche fotografiche.</descrizione>
+        <prezzo>27.50</prezzo>
+        <marca>Studio Tecnica</marca>
+        <immagine>immagini/manuale-di-fotografia.jpg</immagine>
+        <disponibilita>Disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>208</id>
+        <nome>Storie della buonanotte</nome>
+        <descrizione>Una raccolta di racconti brevi e delicati per accompagnare i più piccoli al sonno.</descrizione>
+        <prezzo>15.90</prezzo>
+        <marca>Storie Bimbi</marca>
+        <immagine>immagini/storie-della-buonanotte.jpg</immagine>
+        <disponibilita>Disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>209</id>
+        <nome>Il gusto del pane</nome>
+        <descrizione>Ricette e tecniche per preparare pane, focacce e lievitati fatti in casa.</descrizione>
+        <prezzo>19.90</prezzo>
+        <marca>Casa Editrice Verde</marca>
+        <immagine>immagini/il-gusto-del-pane.jpg</immagine>
+        <disponibilita>Disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>210</id>
+        <nome>Creatività quotidiana</nome>
+        <descrizione>Esercizi e spunti per sviluppare idee creative nella vita di ogni giorno.</descrizione>
+        <prezzo>17.90</prezzo>
+        <marca>Studio Tecnica</marca>
+        <immagine>immagini/creativita-quotidiana.jpg</immagine>
+        <disponibilita>Disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>211</id>
+        <nome>Il respiro del bosco</nome>
+        <descrizione>Un romanzo intenso sul rapporto tra persone, natura e cambiamento.</descrizione>
+        <prezzo>13.90</prezzo>
+        <marca>Edizioni Aurora</marca>
+        <immagine>immagini/il-respiro-del-bosco.jpg</immagine>
+        <disponibilita>Disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>212</id>
+        <nome>Scienza per curiosi</nome>
+        <descrizione>Spiegazioni chiare e divertenti per comprendere i fenomeni della vita quotidiana.</descrizione>
+        <prezzo>21.90</prezzo>
+        <marca>Orizzonte Libri</marca>
+        <immagine>immagini/scienza-per-curiosi.jpg</immagine>
+        <disponibilita>Disponibile</disponibilita>
+    </prodotto>
+</prodotti>

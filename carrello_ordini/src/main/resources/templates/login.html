@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="it" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width"/>
+    <link rel="stylesheet" th:href="@{/css/style.css}"/>
+    <title>Login - CasaViva</title>
+</head>
+<body>
+<div th:replace="~{fragments/header :: header}"></div>
+
+<main class="auth">
+    <h1>Accedi</h1>
+    <form th:action="@{/index.html}" method="get">
+        <div class="field">
+            <label>Email</label>
+            <input name="email" type="email" required/>
+        </div>
+        <div class="field">
+            <label>Password</label>
+            <input name="password" type="password" required/>
+        </div>
+        <button>Accedi</button>
+    </form>
+    <p class="registration-message success" th:if="${registrationMessage != null}"
+       th:text="${registrationMessage}"></p>
+    <p>Non hai un account? <a th:href="@{/registrazione}">Registrati</a> ·
+        <a th:href="@{/index.html}">Torna alla home</a></p>
+</main>
+
+<div th:replace="~{fragments/footer :: footer}"></div>
+</body>
+</html>

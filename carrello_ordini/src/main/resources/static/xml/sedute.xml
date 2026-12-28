@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<prodotti categoria="sedute">
+    <prodotto>
+        <id>501</id>
+        <nome>Sedia Nido</nome>
+        <descrizione>Sedia in legno chiaro con seduta imbottita e linee accoglienti.</descrizione>
+        <prezzo>89.00</prezzo>
+        <marca>CasaViva Home</marca>
+        <immagine>immagini/sedia-nido.jpg</immagine>
+        <disponibilita>Disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>502</id>
+        <nome>Poltrona Comfort</nome>
+        <descrizione>Poltrona ampia e morbida, ideale per leggere e rilassarsi.</descrizione>
+        <prezzo>189.00</prezzo>
+        <marca>CasaViva Home</marca>
+        <immagine>immagini/poltrona-comfort.jpg</immagine>
+        <disponibilita>Disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>503</id>
+        <nome>Sgabello Alto</nome>
+        <descrizione>Sgabello da cucina con struttura resistente e poggiapiedi integrato.</descrizione>
+        <prezzo>69.90</prezzo>
+        <marca>Forma Casa</marca>
+        <immagine>immagini/sgabello-alto.jpg</immagine>
+        <disponibilita>Disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>504</id>
+        <nome>Pouf Nuvola</nome>
+        <descrizione>Pouf versatile con rivestimento morbido, perfetto come seduta o poggiapiedi.</descrizione>
+        <prezzo>59.90</prezzo>
+        <marca>Forma Casa</marca>
+        <immagine>immagini/pouf-nuvola.jpg</immagine>
+        <disponibilita>Disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>505</id>
+        <nome>Panca Ingresso</nome>
+        <descrizione>Panca compatta in legno con cuscino imbottito per l'ingresso di casa.</descrizione>
+        <prezzo>119.00</prezzo>
+        <marca>Materia Design</marca>
+        <immagine>immagini/panca-ingresso.jpg</immagine>
+        <disponibilita>Disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>506</id>
+        <nome>Sedia Lounge</nome>
+        <descrizione>Sedia avvolgente con braccioli e rivestimento in tessuto neutro.</descrizione>
+        <prezzo>149.90</prezzo>
+        <marca>Materia Design</marca>
+        <immagine>immagini/sedia-lounge.jpg</immagine>
+        <disponibilita>Disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>507</id>
+        <nome>Sedia Pieghevole</nome>
+        <descrizione>Sedia pratica e salvaspazio, facile da riporre e da utilizzare.</descrizione>
+        <prezzo>39.90</prezzo>
+        <marca>CasaViva Home</marca>
+        <immagine>immagini/sedia-pieghevole.jpg</immagine>
+        <disponibilita>Disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>508</id>
+        <nome>Poltroncina Relax</nome>
+        <descrizione>Poltroncina dal design elegante con seduta profonda e confortevole.</descrizione>
+        <prezzo>219.00</prezzo>
+        <marca>Forma Casa</marca>
+        <immagine>immagini/poltroncina-relax.jpg</immagine>
+        <disponibilita>Non disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>509</id>
+        <nome>Set Due Sedie</nome>
+        <descrizione>Coppia di sedie coordinate, adatte alla sala da pranzo o alla cucina.</descrizione>
+        <prezzo>129.90</prezzo>
+        <marca>CasaViva Home</marca>
+        <immagine>immagini/set-due-sedie.jpg</immagine>
+        <disponibilita>Disponibile</disponibilita>
+    </prodotto>
+    <prodotto>
+        <id>510</id>
+        <nome>Sgabello Basso</nome>
+        <descrizione>Sgabello basso e robusto con superficie in legno naturale.</descrizione>
+        <prezzo>42.90</prezzo>
+        <marca>Materia Design</marca>
+        <immagine>immagini/sgabello-basso.jpg</immagine>
+        <disponibilita>Non disponibile</disponibilita>
+    </prodotto>
+</prodotti>

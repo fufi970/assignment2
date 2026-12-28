@@ -1,0 +1,35 @@
+Utilizzando un unico foglio di stile, style.css, scrivete le seguenti pagine mantenendo un aspetto grafico
+omogeneo, usa un foglio di stile particolarmente semplice, usa come riferimento stile_princ.css  e non creare immagini .svg
+a. login.html: pagina con possibilità di inserire username e password e link a pagina di registrazione
+b. registrazione.html: pagina con possibilità di inserire dati a piacere
+c. home.html: pagina contenente
+• navigation bar con nome del servizio, nome del cliente, barra di ricerca, menu
+informazioni account con voci a vostra scelta, e link alla pagina del carrello
+• sidebar sinistra con elencate una serie di categorie
+• contenuto principale con anteprima di 4 prodotti con immagine, breve descrizione,
+prezzo e numero di stelle
+• footer con disclaimer, copyright, etc…
+d. carrello.html: pagina contenente
+• navigation bar con nome del servizio, nome del cliente, barra di ricerca e menu
+informazioni account
+• contenuto del carrello con anteprima di 2 prodotti con immagine, breve descrizione,
+prezzo e quantità modificalbile
+• sidebar destra con totale provvisorio e link alla pagina di check-out
+• footer con disclaimer, copyright, etc…
+e. checkout.html: pagina con simulazione pagamento e possibilià di inserire/modificare l’indirizzo di
+spedizione e la modalità di pagamento. La pagina è strutturata sempre con navigation bar e footer
+come nella pagina principale
+3. Funzionalità simulate dell’applicativo
+a. Da pagina di login si va sempre alla home (il login ha sempre successo…) ma bisogna verificare
+che username e password siano presenti
+b. Nella pagina di registrazione i dati devono essere obbligatori e con i vincoli che riterrete opportuni
+c. Il pulsante della barra di ricerca vi riporta sempre alla stessa pagina principale ma il testo della
+ricerca è obbligatorio
+d. I prodotti presenti nella pagina principale hanno un pulsante “aggiungi al carrello”, che fa
+comparire una modale che conferma l’aggiunta al carrello, e un pulsante “maggiori informazioni”,
+che fa comparire una modale con immagine più grande e descrizione dettagliata
+e. Il carrello, che al momento ha dati statici, deve però calcolare dinamicamente il totale in base alla
+quantità di prodotto (che il cliente può modificare)
+f. Nella pagina di checkout il pulsante checkout porta a una semplice pagina di conferma acquisto,
+strutturata sempre con navigation bar e footer come nella pagina principale, con un link “continua
+a fare acquisti” per tornare alla home.

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="it" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width"/>
+    <link rel="stylesheet" th:href="@{/css/style.css}"/>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script th:src="@{/js/checkout.js}" defer></script>
+    <title>Checkout - CasaViva</title>
+</head>
+<body>
+<div th:replace="~{fragments/header :: header}"></div>
+<script th:src="@{/js/cart-notification.js}" defer></script>
+<main class="main">
+    <h1>Checkout</h1>
+    <form th:action="@{/index.html}" method="get">
+        <h2>Indirizzo di spedizione</h2>
+        <div class="field-row">
+            <div class="field">
+                <label>Nome *</label>
+                <input required/>
+            </div>
+            <div class="field">
+                <label>Cognome *</label>
+                <input required/>
+            </div>
+        </div>
+        <div class="field">
+            <label>Indirizzo *</label>
+            <input required/>
+        </div>
+        <div class="field-row">
+            <div class="field">
+                <label>Città *</label>
+                <input required/>
+            </div>
+            <div class="field">
+                <label>CAP *</label>
+                <input pattern="[0-9]{5}" required/>
+            </div>
+        </div>
+        <h2>Pagamento</h2>
+        <label><input type="radio" name="pagamento" checked/> Carta</label>
+        <label><input type="radio" name="pagamento"/> Contrassegno</label>
+        <p><button>Conferma checkout</button></p>
+        <div class="confirm">
+            Acquisto confermato. <a th:href="@{/index.html}">Continua a fare acquisti</a>
+        </div>
+    </form>
+</main>
+<div th:replace="~{fragments/footer :: footer}"></div>
+</body>
+</html>
