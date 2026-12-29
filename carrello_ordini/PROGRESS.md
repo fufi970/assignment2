@@ -17,6 +17,9 @@ Realizzare l'applicativo CasaViva con architettura MVC, gestione locale di regis
 - Il caricamento dei prodotti continua a usare il catalogo/backend esterno tramite API.
 - La home carica un numero configurabile di prodotti casuali dal catalogo backend tramite il proxy MVC `/api/prodotti/random`.
 - Il click su una categoria carica i prodotti tramite `/api/prodotti?categoria={categoria}`.
+- Gli utenti autenticati hanno il link `Ordini` nell'header e possono consultare lo storico ordini.
+- Gli endpoint `/api/ordini` e `/api/ordini/{id}` restituiscono lo storico e il dettaglio filtrati per utente.
+- Il dettaglio ordine è disponibile anche in XML tramite `/api/ordini/{id}/xml` e viene usato dalla pagina storico.
 
 ## File modificati o aggiunti
 

@@ -200,7 +200,7 @@ document.addEventListener('DOMContentLoaded', () => {
         $productDialog.prop('hidden', true);
     });
 
-    $(document).on('click', 'button[data-modal="details"]', function () {
+    $(document).on('click', 'button[data-modal="details"], .product h3, .product img.pic', function () {
         const product = this.closest('.product');
         if (!product) return;
 

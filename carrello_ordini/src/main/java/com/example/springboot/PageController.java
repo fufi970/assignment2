@@ -38,6 +38,14 @@ public class PageController {
         return "checkout";
     }
 
+    @GetMapping("/ordini.html")
+    public String ordini(HttpSession session) {
+        if (session.getAttribute("utenteId") == null) {
+            return "redirect:/login.html";
+        }
+        return "ordini";
+    }
+
     @GetMapping("/privacy.html")
     public String privacy() {
         return "privacy";

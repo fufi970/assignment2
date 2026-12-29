@@ -26,12 +26,24 @@
 - [x] Salvare nelle righe ordine uno snapshot di nome prodotto, prezzo, quantità e subtotale.
 - [x] Calcolare il totale del checkout lato server usando `BigDecimal`.
 - [x] Svuotare `carrello_righe` solo dopo la creazione riuscita dell'ordine.
-- [x] Verificare manualmente registrazione, login, carrello, aggiornamento, cancellazione e checkout con MySQL.
+- [x] Esporre `GET /api/ordini` per lo storico dell'utente autenticato.
+- [x] Esporre `GET /api/ordini/{id}` per il dettaglio di un ordine dell'utente autenticato.
+- [x] Esporre `GET /api/ordini/{id}/xml` per il dettaglio ordine nel formato XML richiesto dalla consegna.
+- [x] Aggiungere nell'header il collegamento allo storico ordini per gli utenti autenticati.
+- [x] Creare la pagina Thymeleaf `/ordini.html` per lo storico degli ordini.
+- [x] Mostrare i prodotti degli ordini e consentire di aggiungerli nuovamente al carrello.
+- [x] Verificare manualmente registrazione, login, carrello, aggiornamento, cancellazione, checkout e storico ordini con MySQL.
+- [x] Aggiungere `GET /health` come health check HTTP dell'applicazione.
+- [x] Aggiungere `GET /health/db` per verificare la connessione al database MySQL.
+- [x] Sostituire i test iniziali del template Spring Boot con `CasaVivaControllerTest`.
+- [x] Aggiungere test automatici per home, health check e redirect delle pagine protette.
+- [x] Aggiungere test automatici per registrazione, login, logout e gestione della sessione.
+- [x] Aggiungere test automatici per elenco, inserimento, aggiornamento e cancellazione del carrello.
+- [x] Aggiungere test automatici per checkout, storico ordini e dettaglio XML.
 
 ### Da completare — priorità alta
 
-- [ ] Aggiornare i test iniziali `HelloControllerTest` e `HelloControllerIntegrationTest`, che verificano ancora il testo `Greetings from Spring Boot!` e l'endpoint inesistente `/home`.
-- [ ] Aggiungere test automatici per registrazione, login, autorizzazione, aggiunta duplicata, lettura carrello, aggiornamento quantità e cancellazione.
+- [ ] Aggiungere un test specifico per il rifiuto dell'inserimento duplicato nel carrello.
 - [ ] Aggiungere test di integrazione del checkout: ordine, righe ordine, totale e svuotamento atomico del carrello.
 - [x] Integrare nella home l'endpoint backend per categoria, ad esempio `/api/prodotti?categoria=lampade`.
 - [ ] Verificare e gestire l'indisponibilità dei prodotti e lo stock lato server durante aggiunta e checkout.
@@ -39,9 +51,6 @@
 
 ### Da completare — priorità media
 
-- [ ] Aggiungere `GET /api/ordini` per lo storico ordini dell'utente autenticato.
-- [ ] Aggiungere `GET /api/ordini/{id}` per il dettaglio di un ordine dell'utente autenticato.
-- [ ] Aggiungere una pagina Thymeleaf per lo storico e il dettaglio degli ordini.
 - [ ] Aggiungere un endpoint per svuotare manualmente tutto il carrello, se richiesto dal flusso finale.
 - [ ] Impedire doppie conferme checkout e gestire race condition con locking/idempotenza.
 - [ ] Rimuovere gradualmente i file XML locali non più usati come sorgente runtime del catalogo e del carrello.
@@ -54,7 +63,8 @@
 - [ ] Valutare CSRF, cookie `HttpOnly`/`Secure`, gestione sessione e protezione degli endpoint in produzione.
 - [ ] Disabilitare o limitare `spring.jpa.show-sql` nei profili non di sviluppo.
 - [ ] Aggiornare la documentazione API e aggiungere esempi di richieste/risposte.
-- [ ] Eseguire `./mvnw clean test` senza fallimenti dopo l'aggiornamento dei test.
+- [x] Eseguire i test isolati con `./mvnw -q -Dtest=CasaVivaControllerTest test` senza dipendenza da MySQL.
+- [ ] Aggiungere un profilo database di test ed eseguire `./mvnw clean test` con test di integrazione.
 
 ## Decisioni architetturali
 

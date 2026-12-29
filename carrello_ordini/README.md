@@ -25,6 +25,8 @@ I controller delegano la logica di business ai servizi e le API restituiscono DT
 - checkout transazionale;
 - creazione di `ordine` e `ordine_righe`;
 - svuotamento del carrello dopo checkout riuscito.
+- storico degli ordini dell'utente autenticato;
+- possibilità di riaggiungere al carrello i prodotti di un ordine precedente.
 
 ## Prerequisiti
 
@@ -85,6 +87,8 @@ Dopo modifiche a Java, template o JavaScript è necessario riavviare l'applicazi
 | `/carrello.html` | Carrello dell'utente autenticato |
 | `/checkout.html` | Checkout dell'utente autenticato |
 | `/privacy.html` | Informativa privacy |
+| `/health` | Health check dell'applicazione, restituisce HTTP 200 |
+| `/health/db` | Verifica la connessione MySQL; restituisce 200 se attiva, 503 altrimenti |
 
 ## API dell'applicazione
 
@@ -155,6 +159,18 @@ Esempio di richiesta:
 ```
 
 Il backend calcola il totale usando i prezzi del catalogo, salva uno snapshot nelle righe ordine e svuota `carrello_righe` nella stessa transazione.
+
+### Ordini
+
+```text
+GET /api/ordini
+GET /api/ordini/{id}
+GET /api/ordini/{id}/xml
+```
+
+Gli endpoint restituiscono solo gli ordini appartenenti all'utente autenticato. La pagina `/ordini.html` usa il dettaglio XML per mostrare destinatario, stato, data, totale e righe dell'ordine; ogni riga può essere aggiunta nuovamente al carrello.
+
+Il formato XML del dettaglio è analogo a `carrello.xml`: contiene un elemento radice `<ordine>` e una sequenza di elementi prodotto `<elemento>`.
 
 ## Tabelle MySQL
 

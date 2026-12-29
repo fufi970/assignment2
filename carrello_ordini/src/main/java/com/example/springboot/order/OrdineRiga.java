@@ -63,6 +63,30 @@ public class OrdineRiga {
         this.subtotale = subtotale;
     }
 
+    public Long getId() {
+        return id;
+    }
+
+    public String getProdottoId() {
+        return prodottoId;
+    }
+
+    public String getNomeProdotto() {
+        return nomeProdotto;
+    }
+
+    public BigDecimal getPrezzoUnitario() {
+        return prezzoUnitario;
+    }
+
+    public int getQuantita() {
+        return quantita;
+    }
+
+    public BigDecimal getSubtotale() {
+        return subtotale;
+    }
+
     @PrePersist
     void onCreate() {
         createdAt = LocalDateTime.now();

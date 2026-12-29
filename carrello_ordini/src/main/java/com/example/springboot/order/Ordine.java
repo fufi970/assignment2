@@ -110,6 +110,42 @@ public class Ordine {
         return totale;
     }
 
+    public Long getUtenteId() {
+        return utente.getId();
+    }
+
+    public String getStato() {
+        return stato;
+    }
+
+    public String getNomeDestinatario() {
+        return nomeDestinatario;
+    }
+
+    public String getCognomeDestinatario() {
+        return cognomeDestinatario;
+    }
+
+    public String getIndirizzoSpedizione() {
+        return indirizzoSpedizione;
+    }
+
+    public String getCittaSpedizione() {
+        return cittaSpedizione;
+    }
+
+    public String getCapSpedizione() {
+        return capSpedizione;
+    }
+
+    public String getMetodoPagamento() {
+        return metodoPagamento;
+    }
+
+    public LocalDateTime getCreatedAt() {
+        return createdAt;
+    }
+
     public void setTotale(BigDecimal totale) {
         this.totale = totale;
     }

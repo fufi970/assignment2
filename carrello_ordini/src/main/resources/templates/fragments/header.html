@@ -21,6 +21,8 @@
                     <circle cx="24" cy="27" r="2"/>
                 </svg>
                 <span class="cart-count" hidden>0</span></a>
+                <a class="orders-link" th:if="${session.utenteId != null}"
+                   th:href="@{/ordini.html}" aria-label="Ordini precedenti">Ordini</a>
             </nav>
             <nav class="account-nav">
                 <span th:if="${session.utenteId != null}" class="user-avatar"

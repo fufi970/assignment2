@@ -1,0 +1,693 @@
+[[1;34mINFO[m] Scanning for projects...
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m------------------< [0;36mcom.example:spring-boot-complete[0;1m >------------------[m
+[[1;34mINFO[m] [1mBuilding spring-boot-complete 0.0.1-SNAPSHOT[m
+[[1;34mINFO[m] [1m--------------------------------[ jar ]---------------------------------[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-resources-plugin:3.3.1:resources[m [1m(default-resources)[m @ [36mspring-boot-complete[0;1m ---[m
+[[1;34mINFO[m] Copying 1 resource from src/main/resources to target/classes
+[[1;34mINFO[m] Copying 96 resources from src/main/resources to target/classes
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-compiler-plugin:3.14.1:compile[m [1m(default-compile)[m @ [36mspring-boot-complete[0;1m ---[m
+[[1;34mINFO[m] Nothing to compile - all classes are up to date.
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-resources-plugin:3.3.1:testResources[m [1m(default-testResources)[m @ [36mspring-boot-complete[0;1m ---[m
+[[1;34mINFO[m] skip non existing resourceDirectory /home/fulvio/devel/wsda/assignment2/carrello_ordini/src/test/resources
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-compiler-plugin:3.14.1:testCompile[m [1m(default-testCompile)[m @ [36mspring-boot-complete[0;1m ---[m
+[[1;34mINFO[m] Nothing to compile - all classes are up to date.
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m--- [0;32mmaven-surefire-plugin:3.5.6:test[m [1m(default-test)[m @ [36mspring-boot-complete[0;1m ---[m
+[[1;34mINFO[m] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[[1;34mINFO[m] 
+[[1;34mINFO[m] -------------------------------------------------------
+[[1;34mINFO[m]  T E S T S
+[[1;34mINFO[m] -------------------------------------------------------
+[[1;34mINFO[m] Running com.example.springboot.[1mHelloControllerTest[m
+18:51:49.739 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.example.springboot.HelloControllerTest]: HelloControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+18:51:49.872 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.example.springboot.Application for test class com.example.springboot.HelloControllerTest
+18:51:49.949 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.example.springboot.HelloControllerTest]: HelloControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+18:51:49.954 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.example.springboot.Application for test class com.example.springboot.HelloControllerTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.8)
+
+2026-12-29T18:51:50.264+01:00  INFO 1304 --- [           main] c.e.springboot.HelloControllerTest       : Starting HelloControllerTest using Java 21.0.13.1 with PID 1304 (started by fulvio in /home/fulvio/devel/wsda/assignment2/carrello_ordini)
+2026-12-29T18:51:50.266+01:00  INFO 1304 --- [           main] c.e.springboot.HelloControllerTest       : No active profile set, falling back to 1 default profile: "default"
+2026-12-29T18:51:50.958+01:00  INFO 1304 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-29T18:51:51.016+01:00  INFO 1304 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 49 ms. Found 5 JPA repository interfaces.
+2026-12-29T18:51:51.646+01:00  INFO 1304 --- [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-29T18:51:51.688+01:00  INFO 1304 --- [           main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.24.Final
+2026-12-29T18:51:52.158+01:00  INFO 1304 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-29T18:51:52.183+01:00  INFO 1304 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-29T18:51:52.325+01:00  INFO 1304 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@67fd2e17
+2026-12-29T18:51:52.327+01:00  INFO 1304 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-29T18:51:52.372+01:00  WARN 1304 --- [           main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-12-29T18:51:52.388+01:00  INFO 1304 --- [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/casaviva?useSSL=false&serverTimezone=Europe/Rome&allowPublicKeyRetrieval=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.46
+	Default catalog/schema: casaviva/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-29T18:51:53.210+01:00  INFO 1304 --- [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-29T18:51:53.299+01:00  INFO 1304 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-29T18:51:53.523+01:00  INFO 1304 --- [           main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-29T18:51:53.917+01:00  WARN 1304 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-29T18:51:53.939+01:00  INFO 1304 --- [           main] o.s.b.w.a.WelcomePageHandlerMapping      : Adding welcome page: class path resource [static/index.html]
+2026-12-29T18:51:54.559+01:00  INFO 1304 --- [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-29T18:51:54.560+01:00  INFO 1304 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-29T18:51:54.569+01:00  INFO 1304 --- [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-12-29T18:51:54.581+01:00  INFO 1304 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 20 ms
+2026-12-29T18:51:54.651+01:00  INFO 1304 --- [           main] c.e.springboot.HelloControllerTest       : Started HelloControllerTest in 4.641 seconds (process running for 5.872)
+
+MockHttpServletRequest:
+      HTTP Method = GET
+      Request URI = /home
+       Parameters = {}
+          Headers = []
+             Body = null
+    Session Attrs = {}
+
+Handler:
+             Type = org.springframework.web.servlet.resource.ResourceHttpRequestHandler
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = org.springframework.web.servlet.resource.NoResourceFoundException
+
+ModelAndView:
+        View name = null
+             View = null
+            Model = null
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 404
+    Error message = No static resource home.
+          Headers = []
+     Content type = null
+             Body = 
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+
+MockHttpServletRequest:
+      HTTP Method = GET
+      Request URI = /
+       Parameters = {}
+          Headers = [Accept:"application/json"]
+             Body = null
+    Session Attrs = {}
+
+Handler:
+             Type = com.example.springboot.PageController
+           Method = com.example.springboot.PageController#home(Model)
+
+Async:
+    Async started = false
+     Async result = null
+
+Resolved Exception:
+             Type = null
+
+ModelAndView:
+        View name = index
+             View = null
+        Attribute = productsImageBaseUrl
+            value = http://localhost:8081
+
+FlashMap:
+       Attributes = null
+
+MockHttpServletResponse:
+           Status = 200
+    Error message = null
+          Headers = [Content-Language:"en", Content-Type:"text/html;charset=UTF-8"]
+     Content type = text/html;charset=UTF-8
+             Body = <!doctype html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width"/>
+    <link rel="stylesheet" href="/css/style.css"/>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="/js/request.js" defer></script>
+    <script src="/js/prodotti.js" defer></script>
+    <title>CasaViva - rendi la tua casa più accogliente</title>
+</head>
+<body data-page="index"
+      data-products-endpoint="/api/prodotti/random"
+      data-cart-lines-endpoint="/api/carrello/righe" data-products-image-base-url="http://localhost:8081">
+<header>
+    <div class="bar">
+        <a class="brand" href="/index.html" aria-label="CasaViva">
+            <svg class="brand-logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+                <path d="M7 23 24 9l17 14v16a3 3 0 0 1-3 3H10a3 3 0 0 1-3-3Z"/>
+                <path class="brand-logo-door" d="M19 42V28h10v14"/>
+                <path class="brand-logo-window" d="M14 25h6v6h-6zm14 0h6v6h-6z"/>
+            </svg>
+            <span class="brand-name">Casa<span>Viva</span></span>
+        </a>
+        <p class="black-friday-message">Black Friday: occasioni da vivere!</p>
+        <form class="search" action="/index.html">
+            <input name="q" required placeholder="Cerca"/>
+            <button>Cerca</button>
+        </form>
+        <nav>
+            <a class="cart-link" href="/carrello.html" aria-label="Carrello">
+                <svg class="cart-icon" viewBox="0 0 32 32" aria-hidden="true">
+                    <path d="M3 5h4l3 16h14l4-11H8"/>
+                    <circle cx="13" cy="27" r="2"/>
+                    <circle cx="24" cy="27" r="2"/>
+                </svg>
+                <span class="cart-count" hidden>0</span></a>
+                
+            </nav>
+            <nav class="account-nav">
+                
+                
+                
+                <a href="/login">Accedi</a>
+                <a href="/registrazione">Registrati</a>
+            </nav>
+        <script src="/js/cart-notification.js" defer></script>
+    </div>
+</header>
+<main class="main">
+    <div class="home-grid">
+        <aside class="side">
+            <h2>Categorie</h2>
+            <nav>
+                <a href="#prodotti" data-category="abbigliamento">Abbigliamento</a>
+                <a href="#prodotti" data-category="decorazioni">Decorazioni</a>
+                <a href="#prodotti" data-category="elettronica">Elettronica</a>
+                <a href="#prodotti" data-category="lampade">Lampade</a>
+                <a href="#prodotti" data-category="libri">Libri</a>
+                <a href="#prodotti" data-category="sedute">Sedute</a>
+                <a href="#prodotti" data-category="tessili">Tessili</a>
+            </nav>
+        </aside>
+        <section>
+            <div class="products-heading">
+                <h2 id="prodotti">Prodotti selezionati dal catalogo</h2>
+                <button class="filter-button" type="button" aria-label="Ordina prodotti" aria-haspopup="dialog">
+                    <span aria-hidden="true">☷</span>
+                </button>
+            </div>
+            <div class="products">
+                <p class="products-status">Caricamento prodotti...</p>
+            </div>
+        </section>
+    </div>
+</main>
+<div class="product-dialog" role="dialog" aria-modal="true" aria-labelledby="product-dialog-title" aria-describedby="product-dialog-message" hidden>
+    <div class="product-dialog-content">
+        <button class="product-dialog-close" type="button" aria-label="Chiudi">&times;</button>
+        <h2 id="product-dialog-title"></h2>
+        <img id="product-dialog-image" alt=""/>
+        <p id="product-dialog-message"></p>
+        <p id="product-dialog-price"></p>
+        <p id="product-dialog-availability"></p>
+    </div>
+</div>
+<dialog class="filter-dialog" aria-labelledby="filter-dialog-title">
+    <h2 id="filter-dialog-title">Ordina prodotti</h2>
+    <form method="dialog" class="filter-form">
+        <label><input type="radio" name="sort" value="price-asc" checked/> Prezzo crescente</label>
+        <label><input type="radio" name="sort" value="price-desc"/> Prezzo decrescente</label>
+        <label><input type="radio" name="sort" value="name-asc"/> Nome alfabetico crescente</label>
+        <label><input type="radio" name="sort" value="name-desc"/> Nome alfabetico decrescente</label>
+        <div class="filter-actions">
+            <button type="submit" value="cancel">Annulla</button>
+            <button type="submit" value="apply">Applica</button>
+        </div>
+    </form>
+</dialog>
+<footer class="site-footer">
+    <p>&copy; 2026 CasaViva - P. IVA e C. F. 0123456789 - <a href="/privacy.html">Privacy</a> </p>
+    <p>Sede legale: Viale delle Scienze 1, 90133 Palermo (PA)</p>
+</footer>
+</body>
+</html>
+
+    Forwarded URL = null
+   Redirected URL = null
+          Cookies = []
+[[1;31mERROR[m] [1;31mTests [0;1mrun: [0;1m2[m, [1;31mFailures: [0;1;31m2[m, Errors: 0, Skipped: 0, Time elapsed: 5.842 s[1;31m <<< FAILURE![m -- in com.example.springboot.[1mHelloControllerTest[m
+[[1;31mERROR[m] com.example.springboot.HelloControllerTest.getHome -- Time elapsed: 0.406 s <<< FAILURE!
+java.lang.AssertionError: Status expected:<200> but was:<404>
+	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:62)
+	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:129)
+	at org.springframework.test.web.servlet.result.StatusResultMatchers.lambda$matcher$0(StatusResultMatchers.java:600)
+	at org.springframework.test.web.servlet.MockMvc$1.andExpect(MockMvc.java:212)
+	at com.example.springboot.HelloControllerTest.getHome(HelloControllerTest.java:34)
+
+[[1;31mERROR[m] com.example.springboot.HelloControllerTest.getHello -- Time elapsed: 0.268 s <<< FAILURE!
+java.lang.AssertionError: 
+Response content
+Expected: "Greetings from Spring Boot!"
+     but: was "<!doctype html>\n<html lang=\"it\">\n<head>\n    <meta charset=\"UTF-8\"/>\n    <meta name=\"viewport\" content=\"width=device-width\"/>\n    <link rel=\"stylesheet\" href=\"/css/style.css\"/>\n    <script src=\"https://code.jquery.com/jquery-3.7.1.min.js\"></script>\n    <script src=\"/js/request.js\" defer></script>\n    <script src=\"/js/prodotti.js\" defer></script>\n    <title>CasaViva - rendi la tua casa più accogliente</title>\n</head>\n<body data-page=\"index\"\n      data-products-endpoint=\"/api/prodotti/random\"\n      data-cart-lines-endpoint=\"/api/carrello/righe\" data-products-image-base-url=\"http://localhost:8081\">\n<header>\n    <div class=\"bar\">\n        <a class=\"brand\" href=\"/index.html\" aria-label=\"CasaViva\">\n            <svg class=\"brand-logo\" viewBox=\"0 0 48 48\" aria-hidden=\"true\" focusable=\"false\">\n                <path d=\"M7 23 24 9l17 14v16a3 3 0 0 1-3 3H10a3 3 0 0 1-3-3Z\"/>\n                <path class=\"brand-logo-door\" d=\"M19 42V28h10v14\"/>\n                <path class=\"brand-logo-window\" d=\"M14 25h6v6h-6zm14 0h6v6h-6z\"/>\n            </svg>\n            <span class=\"brand-name\">Casa<span>Viva</span></span>\n        </a>\n        <p class=\"black-friday-message\">Black Friday: occasioni da vivere!</p>\n        <form class=\"search\" action=\"/index.html\">\n            <input name=\"q\" required placeholder=\"Cerca\"/>\n            <button>Cerca</button>\n        </form>\n        <nav>\n            <a class=\"cart-link\" href=\"/carrello.html\" aria-label=\"Carrello\">\n                <svg class=\"cart-icon\" viewBox=\"0 0 32 32\" aria-hidden=\"true\">\n                    <path d=\"M3 5h4l3 16h14l4-11H8\"/>\n                    <circle cx=\"13\" cy=\"27\" r=\"2\"/>\n                    <circle cx=\"24\" cy=\"27\" r=\"2\"/>\n                </svg>\n                <span class=\"cart-count\" hidden>0</span></a>\n                \n            </nav>\n            <nav class=\"account-nav\">\n                \n                \n                \n                <a href=\"/login\">Accedi</a>\n                <a href=\"/registrazione\">Registrati</a>\n            </nav>\n        <script src=\"/js/cart-notification.js\" defer></script>\n    </div>\n</header>\n<main class=\"main\">\n    <div class=\"home-grid\">\n        <aside class=\"side\">\n            <h2>Categorie</h2>\n            <nav>\n                <a href=\"#prodotti\" data-category=\"abbigliamento\">Abbigliamento</a>\n                <a href=\"#prodotti\" data-category=\"decorazioni\">Decorazioni</a>\n                <a href=\"#prodotti\" data-category=\"elettronica\">Elettronica</a>\n                <a href=\"#prodotti\" data-category=\"lampade\">Lampade</a>\n                <a href=\"#prodotti\" data-category=\"libri\">Libri</a>\n                <a href=\"#prodotti\" data-category=\"sedute\">Sedute</a>\n                <a href=\"#prodotti\" data-category=\"tessili\">Tessili</a>\n            </nav>\n        </aside>\n        <section>\n            <div class=\"products-heading\">\n                <h2 id=\"prodotti\">Prodotti selezionati dal catalogo</h2>\n                <button class=\"filter-button\" type=\"button\" aria-label=\"Ordina prodotti\" aria-haspopup=\"dialog\">\n                    <span aria-hidden=\"true\">☷</span>\n                </button>\n            </div>\n            <div class=\"products\">\n                <p class=\"products-status\">Caricamento prodotti...</p>\n            </div>\n        </section>\n    </div>\n</main>\n<div class=\"product-dialog\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"product-dialog-title\" aria-describedby=\"product-dialog-message\" hidden>\n    <div class=\"product-dialog-content\">\n        <button class=\"product-dialog-close\" type=\"button\" aria-label=\"Chiudi\">&times;</button>\n        <h2 id=\"product-dialog-title\"></h2>\n        <img id=\"product-dialog-image\" alt=\"\"/>\n        <p id=\"product-dialog-message\"></p>\n        <p id=\"product-dialog-price\"></p>\n        <p id=\"product-dialog-availability\"></p>\n    </div>\n</div>\n<dialog class=\"filter-dialog\" aria-labelledby=\"filter-dialog-title\">\n    <h2 id=\"filter-dialog-title\">Ordina prodotti</h2>\n    <form method=\"dialog\" class=\"filter-form\">\n        <label><input type=\"radio\" name=\"sort\" value=\"price-asc\" checked/> Prezzo crescente</label>\n        <label><input type=\"radio\" name=\"sort\" value=\"price-desc\"/> Prezzo decrescente</label>\n        <label><input type=\"radio\" name=\"sort\" value=\"name-asc\"/> Nome alfabetico crescente</label>\n        <label><input type=\"radio\" name=\"sort\" value=\"name-desc\"/> Nome alfabetico decrescente</label>\n        <div class=\"filter-actions\">\n            <button type=\"submit\" value=\"cancel\">Annulla</button>\n            <button type=\"submit\" value=\"apply\">Applica</button>\n        </div>\n    </form>\n</dialog>\n<footer class=\"site-footer\">\n    <p>&copy; 2026 CasaViva - P. IVA e C. F. 0123456789 - <a href=\"/privacy.html\">Privacy</a> </p>\n    <p>Sede legale: Viale delle Scienze 1, 90133 Palermo (PA)</p>\n</footer>\n</body>\n</html>\n"
+	at org.hamcrest.MatcherAssert.assertThat(MatcherAssert.java:20)
+	at org.springframework.test.web.servlet.result.ContentResultMatchers.lambda$string$0(ContentResultMatchers.java:141)
+	at org.springframework.test.web.servlet.MockMvc$1.andExpect(MockMvc.java:212)
+	at com.example.springboot.HelloControllerTest.getHello(HelloControllerTest.java:28)
+
+[[1;34mINFO[m] Running com.example.springboot.[1mHelloControllerIntegrationTest[m
+2026-12-29T18:51:55.420+01:00  INFO 1304 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.springboot.HelloControllerIntegrationTest]: HelloControllerIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-29T18:51:55.424+01:00  INFO 1304 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.springboot.Application for test class com.example.springboot.HelloControllerIntegrationTest
+2026-12-29T18:51:55.425+01:00  INFO 1304 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.example.springboot.HelloControllerIntegrationTest]: HelloControllerIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-29T18:51:55.428+01:00  INFO 1304 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.example.springboot.Application for test class com.example.springboot.HelloControllerIntegrationTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.8)
+
+2026-12-29T18:51:55.488+01:00  INFO 1304 --- [           main] c.e.s.HelloControllerIntegrationTest     : Starting HelloControllerIntegrationTest using Java 21.0.13.1 with PID 1304 (started by fulvio in /home/fulvio/devel/wsda/assignment2/carrello_ordini)
+2026-12-29T18:51:55.489+01:00  INFO 1304 --- [           main] c.e.s.HelloControllerIntegrationTest     : No active profile set, falling back to 1 default profile: "default"
+2026-12-29T18:51:55.682+01:00  INFO 1304 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-29T18:51:55.696+01:00  INFO 1304 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 11 ms. Found 5 JPA repository interfaces.
+2026-12-29T18:51:55.883+01:00  INFO 1304 --- [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 0 (http)
+2026-12-29T18:51:55.907+01:00  INFO 1304 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-29T18:51:55.908+01:00  INFO 1304 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.24]
+2026-12-29T18:51:55.960+01:00  INFO 1304 --- [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 469 ms
+2026-12-29T18:51:56.041+01:00  INFO 1304 --- [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-29T18:51:56.060+01:00  INFO 1304 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-29T18:51:56.061+01:00  INFO 1304 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-12-29T18:51:56.068+01:00  INFO 1304 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection com.mysql.cj.jdbc.ConnectionImpl@109fa8e2
+2026-12-29T18:51:56.069+01:00  INFO 1304 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-12-29T18:51:56.071+01:00  WARN 1304 --- [           main] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-12-29T18:51:56.072+01:00  INFO 1304 --- [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/casaviva?useSSL=false&serverTimezone=Europe/Rome&allowPublicKeyRetrieval=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.46
+	Default catalog/schema: casaviva/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-29T18:51:56.149+01:00  INFO 1304 --- [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-29T18:51:56.197+01:00  INFO 1304 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-29T18:51:56.268+01:00  WARN 1304 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-29T18:51:56.274+01:00  INFO 1304 --- [           main] o.s.b.w.a.WelcomePageHandlerMapping      : Adding welcome page: class path resource [static/index.html]
+2026-12-29T18:51:56.430+01:00  INFO 1304 --- [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-12-29T18:51:56.457+01:00  INFO 1304 --- [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 46549 (http) with context path '/'
+2026-12-29T18:51:56.461+01:00  INFO 1304 --- [           main] c.e.s.HelloControllerIntegrationTest     : Started HelloControllerIntegrationTest in 1.025 seconds (process running for 7.682)
+2026-12-29T18:51:56.546+01:00  INFO 1304 --- [o-auto-1-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-29T18:51:56.546+01:00  INFO 1304 --- [o-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-29T18:51:56.547+01:00  INFO 1304 --- [o-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-12-29T18:51:56.611+01:00 ERROR 1304 --- [           main] o.s.t.web.servlet.client.ExchangeResult  : Request details for assertion failure:
+
+> GET http://localhost:46549/
+> RestTestClient-Request-Id: [1]
+> Content-Length: [0]
+
+0 bytes of content (unknown content-type).
+
+< 200 OK OK
+< content-language: [en]
+< content-type: [text/html;charset=UTF-8]
+< date: [Tue, 29 Dec 2026 17:51:56 GMT]
+< transfer-encoding: [chunked]
+
+<!doctype html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width"/>
+    <link rel="stylesheet" href="/css/style.css"/>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="/js/request.js" defer></script>
+    <script src="/js/prodotti.js" defer></script>
+    <title>CasaViva - rendi la tua casa più accogliente</title>
+</head>
+<body data-page="index"
+      data-products-endpoint="/api/prodotti/random"
+      data-cart-lines-endpoint="/api/carrello/righe" data-products-image-base-url="http://localhost:8081">
+<header>
+    <div class="bar">
+        <a class="brand" href="/index.html" aria-label="CasaViva">
+            <svg class="brand-logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+                <path d="M7 23 24 9l17 14v16a3 3 0 0 1-3 3H10a3 3 0 0 1-3-3Z"/>
+                <path class="brand-logo-door" d="M19 42V28h10v14"/>
+                <path class="brand-logo-window" d="M14 25h6v6h-6zm14 0h6v6h-6z"/>
+            </svg>
+            <span class="brand-name">Casa<span>Viva</span></span>
+        </a>
+        <p class="black-friday-message">Black Friday: occasioni da vivere!</p>
+        <form class="search" action="/index.html">
+            <input name="q" required placeholder="Cerca"/>
+            <button>Cerca</button>
+        </form>
+        <nav>
+            <a class="cart-link" href="/carrello.html" aria-label="Carrello">
+                <svg class="cart-icon" viewBox="0 0 32 32" aria-hidden="true">
+                    <path d="M3 5h4l3 16h14l4-11H8"/>
+                    <circle cx="13" cy="27" r="2"/>
+                    <circle cx="24" cy="27" r="2"/>
+                </svg>
+                <span class="cart-count" hidden>0</span></a>
+                
+            </nav>
+            <nav class="account-nav">
+                
+                
+                
+                <a href="/login">Accedi</a>
+                <a href="/registrazione">Registrati</a>
+            </nav>
+        <script src="/js/cart-notification.js" defer></script>
+    </div>
+</header>
+<main class="main">
+    <div class="home-grid">
+        <aside class="side">
+            <h2>Categorie</h2>
+            <nav>
+                <a href="#prodotti" data-category="abbigliamento">Abbigliamento</a>
+                <a href="#prodotti" data-category="decorazioni">Decorazioni</a>
+                <a href="#prodotti" data-category="elettronica">Elettronica</a>
+                <a href="#prodotti" data-category="lampade">Lampade</a>
+                <a href="#prodotti" data-category="libri">Libri</a>
+                <a href="#prodotti" data-category="sedute">Sedute</a>
+                <a href="#prodotti" data-category="tessili">Tessili</a>
+            </nav>
+        </aside>
+        <section>
+            <div class="products-heading">
+                <h2 id="prodotti">Prodotti selezionati dal catalogo</h2>
+                <button class="filter-button" type="button" aria-label="Ordina prodotti" aria-haspopup="dialog">
+                    <span aria-hidden="true">☷</span>
+                </button>
+            </div>
+            <div class="products">
+                <p class="products-status">Caricamento prodotti...</p>
+            </div>
+        </section>
+    </div>
+</main>
+<div class="product-dialog" role="dialog" aria-modal="true" aria-labelledby="product-dialog-title" aria-describedby="product-dialog-message" hidden>
+    <div class="product-dialog-content">
+        <button class="product-dialog-close" type="button" aria-label="Chiudi">&times;</button>
+        <h2 id="product-dialog-title"></h2>
+        <img id="product-dialog-image" alt=""/>
+        <p id="product-dialog-message"></p>
+        <p id="product-dialog-price"></p>
+        <p id="product-dialog-availability"></p>
+    </div>
+</div>
+<dialog class="filter-dialog" aria-labelledby="filter-dialog-title">
+    <h2 id="filter-dialog-title">Ordina prodotti</h2>
+    <form method="dialog" class="filter-form">
+        <label><input type="radio" name="sort" value="price-asc" checked/> Prezzo crescente</label>
+        <label><input type="radio" name="sort" value="price-desc"/> Prezzo decrescente</label>
+        <label><input type="radio" name="sort" value="name-asc"/> Nome alfabetico crescente</label>
+        <label><input type="radio" name="sort" value="name-desc"/> Nome alfabetico decrescente</label>
+        <div class="filter-actions">
+            <button type="submit" value="cancel">Annulla</button>
+            <button type="submit" value="apply">Applica</button>
+        </div>
+    </form>
+</dialog>
+<footer class="site-footer">
+    <p>&copy; 2026 CasaViva - P. IVA e C. F. 0123456789 - <a href="/privacy.html">Privacy</a> </p>
+    <p>Sede legale: Viale delle Scienze 1, 90133 Palermo (PA)</p>
+</footer>
+</body>
+</html>
+
+
+[[1;31mERROR[m] [1;31mTests [0;1mrun: [0;1m1[m, [1;31mFailures: [0;1;31m1[m, Errors: 0, Skipped: 0, Time elapsed: 1.199 s[1;31m <<< FAILURE![m -- in com.example.springboot.[1mHelloControllerIntegrationTest[m
+[[1;31mERROR[m] com.example.springboot.HelloControllerIntegrationTest.getHello -- Time elapsed: 0.149 s <<< FAILURE!
+java.lang.AssertionError: 
+Response body expected:<Greetings from Spring Boot!> but was:<<!doctype html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width"/>
+    <link rel="stylesheet" href="/css/style.css"/>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="/js/request.js" defer></script>
+    <script src="/js/prodotti.js" defer></script>
+    <title>CasaViva - rendi la tua casa più accogliente</title>
+</head>
+<body data-page="index"
+      data-products-endpoint="/api/prodotti/random"
+      data-cart-lines-endpoint="/api/carrello/righe" data-products-image-base-url="http://localhost:8081">
+<header>
+    <div class="bar">
+        <a class="brand" href="/index.html" aria-label="CasaViva">
+            <svg class="brand-logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+                <path d="M7 23 24 9l17 14v16a3 3 0 0 1-3 3H10a3 3 0 0 1-3-3Z"/>
+                <path class="brand-logo-door" d="M19 42V28h10v14"/>
+                <path class="brand-logo-window" d="M14 25h6v6h-6zm14 0h6v6h-6z"/>
+            </svg>
+            <span class="brand-name">Casa<span>Viva</span></span>
+        </a>
+        <p class="black-friday-message">Black Friday: occasioni da vivere!</p>
+        <form class="search" action="/index.html">
+            <input name="q" required placeholder="Cerca"/>
+            <button>Cerca</button>
+        </form>
+        <nav>
+            <a class="cart-link" href="/carrello.html" aria-label="Carrello">
+                <svg class="cart-icon" viewBox="0 0 32 32" aria-hidden="true">
+                    <path d="M3 5h4l3 16h14l4-11H8"/>
+                    <circle cx="13" cy="27" r="2"/>
+                    <circle cx="24" cy="27" r="2"/>
+                </svg>
+                <span class="cart-count" hidden>0</span></a>
+                
+            </nav>
+            <nav class="account-nav">
+                
+                
+                
+                <a href="/login">Accedi</a>
+                <a href="/registrazione">Registrati</a>
+            </nav>
+        <script src="/js/cart-notification.js" defer></script>
+    </div>
+</header>
+<main class="main">
+    <div class="home-grid">
+        <aside class="side">
+            <h2>Categorie</h2>
+            <nav>
+                <a href="#prodotti" data-category="abbigliamento">Abbigliamento</a>
+                <a href="#prodotti" data-category="decorazioni">Decorazioni</a>
+                <a href="#prodotti" data-category="elettronica">Elettronica</a>
+                <a href="#prodotti" data-category="lampade">Lampade</a>
+                <a href="#prodotti" data-category="libri">Libri</a>
+                <a href="#prodotti" data-category="sedute">Sedute</a>
+                <a href="#prodotti" data-category="tessili">Tessili</a>
+            </nav>
+        </aside>
+        <section>
+            <div class="products-heading">
+                <h2 id="prodotti">Prodotti selezionati dal catalogo</h2>
+                <button class="filter-button" type="button" aria-label="Ordina prodotti" aria-haspopup="dialog">
+                    <span aria-hidden="true">☷</span>
+                </button>
+            </div>
+            <div class="products">
+                <p class="products-status">Caricamento prodotti...</p>
+            </div>
+        </section>
+    </div>
+</main>
+<div class="product-dialog" role="dialog" aria-modal="true" aria-labelledby="product-dialog-title" aria-describedby="product-dialog-message" hidden>
+    <div class="product-dialog-content">
+        <button class="product-dialog-close" type="button" aria-label="Chiudi">&times;</button>
+        <h2 id="product-dialog-title"></h2>
+        <img id="product-dialog-image" alt=""/>
+        <p id="product-dialog-message"></p>
+        <p id="product-dialog-price"></p>
+        <p id="product-dialog-availability"></p>
+    </div>
+</div>
+<dialog class="filter-dialog" aria-labelledby="filter-dialog-title">
+    <h2 id="filter-dialog-title">Ordina prodotti</h2>
+    <form method="dialog" class="filter-form">
+        <label><input type="radio" name="sort" value="price-asc" checked/> Prezzo crescente</label>
+        <label><input type="radio" name="sort" value="price-desc"/> Prezzo decrescente</label>
+        <label><input type="radio" name="sort" value="name-asc"/> Nome alfabetico crescente</label>
+        <label><input type="radio" name="sort" value="name-desc"/> Nome alfabetico decrescente</label>
+        <div class="filter-actions">
+            <button type="submit" value="cancel">Annulla</button>
+            <button type="submit" value="apply">Applica</button>
+        </div>
+    </form>
+</dialog>
+<footer class="site-footer">
+    <p>&copy; 2026 CasaViva - P. IVA e C. F. 0123456789 - <a href="/privacy.html">Privacy</a> </p>
+    <p>Sede legale: Viale delle Scienze 1, 90133 Palermo (PA)</p>
+</footer>
+</body>
+</html>
+>
+	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:62)
+	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:129)
+	at org.springframework.test.web.servlet.client.DefaultRestTestClient$DefaultBodySpec.lambda$isEqualTo$0(DefaultRestTestClient.java:408)
+	at org.springframework.test.web.servlet.client.ExchangeResult.assertWithDiagnostics(ExchangeResult.java:221)
+	at org.springframework.test.web.servlet.client.DefaultRestTestClient$DefaultBodySpec.isEqualTo(DefaultRestTestClient.java:407)
+	at com.example.springboot.HelloControllerIntegrationTest.getHello(HelloControllerIntegrationTest.java:21)
+
+[[1;34mINFO[m] 
+[[1;34mINFO[m] Results:
+[[1;34mINFO[m] 
+[[1;31mERROR[m] [1;31mFailures: [m
+[[1;31mERROR[m] [1;31m  HelloControllerIntegrationTest.getHello:21 Response body expected:<Greetings from Spring Boot!> but was:<<!doctype html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width"/>
+    <link rel="stylesheet" href="/css/style.css"/>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="/js/request.js" defer></script>
+    <script src="/js/prodotti.js" defer></script>
+    <title>CasaViva - rendi la tua casa più accogliente</title>
+</head>
+<body data-page="index"
+      data-products-endpoint="/api/prodotti/random"
+      data-cart-lines-endpoint="/api/carrello/righe" data-products-image-base-url="http://localhost:8081">
+<header>
+    <div class="bar">
+        <a class="brand" href="/index.html" aria-label="CasaViva">
+            <svg class="brand-logo" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+                <path d="M7 23 24 9l17 14v16a3 3 0 0 1-3 3H10a3 3 0 0 1-3-3Z"/>
+                <path class="brand-logo-door" d="M19 42V28h10v14"/>
+                <path class="brand-logo-window" d="M14 25h6v6h-6zm14 0h6v6h-6z"/>
+            </svg>
+            <span class="brand-name">Casa<span>Viva</span></span>
+        </a>
+        <p class="black-friday-message">Black Friday: occasioni da vivere!</p>
+        <form class="search" action="/index.html">
+            <input name="q" required placeholder="Cerca"/>
+            <button>Cerca</button>
+        </form>
+        <nav>
+            <a class="cart-link" href="/carrello.html" aria-label="Carrello">
+                <svg class="cart-icon" viewBox="0 0 32 32" aria-hidden="true">
+                    <path d="M3 5h4l3 16h14l4-11H8"/>
+                    <circle cx="13" cy="27" r="2"/>
+                    <circle cx="24" cy="27" r="2"/>
+                </svg>
+                <span class="cart-count" hidden>0</span></a>
+                
+            </nav>
+            <nav class="account-nav">
+                
+                
+                
+                <a href="/login">Accedi</a>
+                <a href="/registrazione">Registrati</a>
+            </nav>
+        <script src="/js/cart-notification.js" defer></script>
+    </div>
+</header>
+<main class="main">
+    <div class="home-grid">
+        <aside class="side">
+            <h2>Categorie</h2>
+            <nav>
+                <a href="#prodotti" data-category="abbigliamento">Abbigliamento</a>
+                <a href="#prodotti" data-category="decorazioni">Decorazioni</a>
+                <a href="#prodotti" data-category="elettronica">Elettronica</a>
+                <a href="#prodotti" data-category="lampade">Lampade</a>
+                <a href="#prodotti" data-category="libri">Libri</a>
+                <a href="#prodotti" data-category="sedute">Sedute</a>
+                <a href="#prodotti" data-category="tessili">Tessili</a>
+            </nav>
+        </aside>
+        <section>
+            <div class="products-heading">
+                <h2 id="prodotti">Prodotti selezionati dal catalogo</h2>
+                <button class="filter-button" type="button" aria-label="Ordina prodotti" aria-haspopup="dialog">
+                    <span aria-hidden="true">☷</span>
+                </button>
+            </div>
+            <div class="products">
+                <p class="products-status">Caricamento prodotti...</p>
+            </div>
+        </section>
+    </div>
+</main>
+<div class="product-dialog" role="dialog" aria-modal="true" aria-labelledby="product-dialog-title" aria-describedby="product-dialog-message" hidden>
+    <div class="product-dialog-content">
+        <button class="product-dialog-close" type="button" aria-label="Chiudi">&times;</button>
+        <h2 id="product-dialog-title"></h2>
+        <img id="product-dialog-image" alt=""/>
+        <p id="product-dialog-message"></p>
+        <p id="product-dialog-price"></p>
+        <p id="product-dialog-availability"></p>
+    </div>
+</div>
+<dialog class="filter-dialog" aria-labelledby="filter-dialog-title">
+    <h2 id="filter-dialog-title">Ordina prodotti</h2>
+    <form method="dialog" class="filter-form">
+        <label><input type="radio" name="sort" value="price-asc" checked/> Prezzo crescente</label>
+        <label><input type="radio" name="sort" value="price-desc"/> Prezzo decrescente</label>
+        <label><input type="radio" name="sort" value="name-asc"/> Nome alfabetico crescente</label>
+        <label><input type="radio" name="sort" value="name-desc"/> Nome alfabetico decrescente</label>
+        <div class="filter-actions">
+            <button type="submit" value="cancel">Annulla</button>
+            <button type="submit" value="apply">Applica</button>
+        </div>
+    </form>
+</dialog>
+<footer class="site-footer">
+    <p>&copy; 2026 CasaViva - P. IVA e C. F. 0123456789 - <a href="/privacy.html">Privacy</a> </p>
+    <p>Sede legale: Viale delle Scienze 1, 90133 Palermo (PA)</p>
+</footer>
+</body>
+</html>
+>[m
+[[1;31mERROR[m] [1;31m  HelloControllerTest.getHello:28 Response content
+Expected: "Greetings from Spring Boot!"
+     but: was "<!doctype html>\n<html lang=\"it\">\n<head>\n    <meta charset=\"UTF-8\"/>\n    <meta name=\"viewport\" content=\"width=device-width\"/>\n    <link rel=\"stylesheet\" href=\"/css/style.css\"/>\n    <script src=\"https://code.jquery.com/jquery-3.7.1.min.js\"></script>\n    <script src=\"/js/request.js\" defer></script>\n    <script src=\"/js/prodotti.js\" defer></script>\n    <title>CasaViva - rendi la tua casa più accogliente</title>\n</head>\n<body data-page=\"index\"\n      data-products-endpoint=\"/api/prodotti/random\"\n      data-cart-lines-endpoint=\"/api/carrello/righe\" data-products-image-base-url=\"http://localhost:8081\">\n<header>\n    <div class=\"bar\">\n        <a class=\"brand\" href=\"/index.html\" aria-label=\"CasaViva\">\n            <svg class=\"brand-logo\" viewBox=\"0 0 48 48\" aria-hidden=\"true\" focusable=\"false\">\n                <path d=\"M7 23 24 9l17 14v16a3 3 0 0 1-3 3H10a3 3 0 0 1-3-3Z\"/>\n                <path class=\"brand-logo-door\" d=\"M19 42V28h10v14\"/>\n                <path class=\"brand-logo-window\" d=\"M14 25h6v6h-6zm14 0h6v6h-6z\"/>\n            </svg>\n            <span class=\"brand-name\">Casa<span>Viva</span></span>\n        </a>\n        <p class=\"black-friday-message\">Black Friday: occasioni da vivere!</p>\n        <form class=\"search\" action=\"/index.html\">\n            <input name=\"q\" required placeholder=\"Cerca\"/>\n            <button>Cerca</button>\n        </form>\n        <nav>\n            <a class=\"cart-link\" href=\"/carrello.html\" aria-label=\"Carrello\">\n                <svg class=\"cart-icon\" viewBox=\"0 0 32 32\" aria-hidden=\"true\">\n                    <path d=\"M3 5h4l3 16h14l4-11H8\"/>\n                    <circle cx=\"13\" cy=\"27\" r=\"2\"/>\n                    <circle cx=\"24\" cy=\"27\" r=\"2\"/>\n                </svg>\n                <span class=\"cart-count\" hidden>0</span></a>\n                \n            </nav>\n            <nav class=\"account-nav\">\n                \n                \n                \n                <a href=\"/login\">Accedi</a>\n                <a href=\"/registrazione\">Registrati</a>\n            </nav>\n        <script src=\"/js/cart-notification.js\" defer></script>\n    </div>\n</header>\n<main class=\"main\">\n    <div class=\"home-grid\">\n        <aside class=\"side\">\n            <h2>Categorie</h2>\n            <nav>\n                <a href=\"#prodotti\" data-category=\"abbigliamento\">Abbigliamento</a>\n                <a href=\"#prodotti\" data-category=\"decorazioni\">Decorazioni</a>\n                <a href=\"#prodotti\" data-category=\"elettronica\">Elettronica</a>\n                <a href=\"#prodotti\" data-category=\"lampade\">Lampade</a>\n                <a href=\"#prodotti\" data-category=\"libri\">Libri</a>\n                <a href=\"#prodotti\" data-category=\"sedute\">Sedute</a>\n                <a href=\"#prodotti\" data-category=\"tessili\">Tessili</a>\n            </nav>\n        </aside>\n        <section>\n            <div class=\"products-heading\">\n                <h2 id=\"prodotti\">Prodotti selezionati dal catalogo</h2>\n                <button class=\"filter-button\" type=\"button\" aria-label=\"Ordina prodotti\" aria-haspopup=\"dialog\">\n                    <span aria-hidden=\"true\">☷</span>\n                </button>\n            </div>\n            <div class=\"products\">\n                <p class=\"products-status\">Caricamento prodotti...</p>\n            </div>\n        </section>\n    </div>\n</main>\n<div class=\"product-dialog\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"product-dialog-title\" aria-describedby=\"product-dialog-message\" hidden>\n    <div class=\"product-dialog-content\">\n        <button class=\"product-dialog-close\" type=\"button\" aria-label=\"Chiudi\">&times;</button>\n        <h2 id=\"product-dialog-title\"></h2>\n        <img id=\"product-dialog-image\" alt=\"\"/>\n        <p id=\"product-dialog-message\"></p>\n        <p id=\"product-dialog-price\"></p>\n        <p id=\"product-dialog-availability\"></p>\n    </div>\n</div>\n<dialog class=\"filter-dialog\" aria-labelledby=\"filter-dialog-title\">\n    <h2 id=\"filter-dialog-title\">Ordina prodotti</h2>\n    <form method=\"dialog\" class=\"filter-form\">\n        <label><input type=\"radio\" name=\"sort\" value=\"price-asc\" checked/> Prezzo crescente</label>\n        <label><input type=\"radio\" name=\"sort\" value=\"price-desc\"/> Prezzo decrescente</label>\n        <label><input type=\"radio\" name=\"sort\" value=\"name-asc\"/> Nome alfabetico crescente</label>\n        <label><input type=\"radio\" name=\"sort\" value=\"name-desc\"/> Nome alfabetico decrescente</label>\n        <div class=\"filter-actions\">\n            <button type=\"submit\" value=\"cancel\">Annulla</button>\n            <button type=\"submit\" value=\"apply\">Applica</button>\n        </div>\n    </form>\n</dialog>\n<footer class=\"site-footer\">\n    <p>&copy; 2026 CasaViva - P. IVA e C. F. 0123456789 - <a href=\"/privacy.html\">Privacy</a> </p>\n    <p>Sede legale: Viale delle Scienze 1, 90133 Palermo (PA)</p>\n</footer>\n</body>\n</html>\n"[m
+[[1;31mERROR[m] [1;31m  HelloControllerTest.getHome:34 Status expected:<200> but was:<404>[m
+[[1;34mINFO[m] 
+[[1;31mERROR[m] [1;31mTests run: 3, Failures: 3, Errors: 0, Skipped: 0[m
+[[1;34mINFO[m] 
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] [1;31mBUILD FAILURE[m
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;34mINFO[m] Total time:  9.700 s
+[[1;34mINFO[m] Finished at: 2026-12-29T18:51:57+01:00
+[[1;34mINFO[m] [1m------------------------------------------------------------------------[m
+[[1;31mERROR[m] Failed to execute goal [32morg.apache.maven.plugins:maven-surefire-plugin:3.5.6:test[m [1m(default-test)[m on project [36mspring-boot-complete[m: [1;31mThere are test failures.[m
+[[1;31mERROR[m] [1;31m[m
+[[1;31mERROR[m] [1;31mSee /home/fulvio/devel/wsda/assignment2/carrello_ordini/target/surefire-reports for the individual test results.[m
+[[1;31mERROR[m] [1;31mSee dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.[m
+[[1;31mERROR[m] -> [1m[Help 1][m
+[[1;31mERROR[m] 
+[[1;31mERROR[m] To see the full stack trace of the errors, re-run Maven with the [1m-e[m switch.
+[[1;31mERROR[m] Re-run Maven using the [1m-X[m switch to enable full debug logging.
+[[1;31mERROR[m] 
+[[1;31mERROR[m] For more information about the errors and possible solutions, please read the following articles:
+[[1;31mERROR[m] [1m[Help 1][m http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException

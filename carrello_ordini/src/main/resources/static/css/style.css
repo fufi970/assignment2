@@ -49,6 +49,14 @@ footer {
 .cart-link:hover .cart-icon {
   stroke: #ffd9a8;
 }
+.orders-link {
+  margin-left: 12px;
+  color: #fff;
+  text-decoration: none;
+}
+.orders-link:hover {
+  color: #ffd9a8;
+}
 .cart-count {
   position: absolute;
   top: -9px;
@@ -200,6 +208,10 @@ button,
 .product p,
 .product b {
   margin: 0;
+}
+.product h3,
+.product img.pic {
+  cursor: pointer;
 }
 .product button[data-modal="cart"] {
   grid-row: 6;
@@ -423,6 +435,32 @@ button,
   display: none;
   padding: 15px;
   background: #dff0df;
+}
+.order-card {
+  margin: 20px 0;
+  padding: 18px;
+  border: 1px solid #dce2e8;
+  border-radius: 4px;
+  background: #fff;
+}
+.order-heading,
+.order-line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.order-heading h2 {
+  margin: 0;
+}
+.order-lines {
+  display: grid;
+  gap: 10px;
+  margin-top: 16px;
+}
+.order-line {
+  padding-top: 10px;
+  border-top: 1px solid #e6ebef;
 }
 .registration-message {
   margin-top: 18px;
