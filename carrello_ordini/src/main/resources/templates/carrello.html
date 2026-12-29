@@ -9,7 +9,8 @@
     <script th:src="@{/js/carrello.js}" defer></script>
     <title>Carrello - CasaViva</title>
 </head>
-<body>
+<body data-cart-lines-endpoint="/api/carrello/righe"
+      th:attr="data-products-image-base-url=${productsImageBaseUrl}">
 <div th:replace="~{fragments/header :: header}"></div>
 <main class="main">
     <h1>Il tuo carrello</h1>

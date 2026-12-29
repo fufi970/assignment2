@@ -1,18 +1,16 @@
-/*
-    Gestisce il funzionamento dinamico della pagina carrello, carica i prodotti dal file
-    carrello.xml, gestisce aumento, diminuzione e cancellazione di un prodotto.
-    Gestisce a run time anche i totali parziali e complessivo.
-     */
+/* Gestisce il carrello persistito dell'utente autenticato. */
 document.addEventListener('DOMContentLoaded', () => {
     const productsContainer = document.querySelector('#cart-products');
     const totalElement = document.querySelector('[data-total]');
     const subtotalsContainer = document.querySelector('[data-subtotals]');
     if (!productsContainer || !totalElement || !subtotalsContainer) return;
 
+    const linesEndpoint = document.body.dataset.cartLinesEndpoint || '/api/carrello/righe';
+    const imageBaseUrl = document.body.dataset.productsImageBaseUrl || window.location.origin;
     const getText = (product, field) => product.querySelector(field)?.textContent.trim() ?? '';
     const formatPrice = (price) => `€ ${price.toFixed(2).replace('.', ',')}`;
+    const imageUrl = (path) => path ? new URL(path, imageBaseUrl).toString() : '';
 
-    /* aggiorna i totali parziali e complessivo */
     const updateTotal = () => {
         const subtotalRows = [];
         const total = [...productsContainer.querySelectorAll('.item')].reduce((sum, item) => {
@@ -32,20 +30,17 @@ document.addEventListener('DOMContentLoaded', () => {
         totalElement.textContent = formatPrice(total);
     };
 
-    /*
-    crea dinamicamente la scheda HTML di un prodotto del carrello,
-    comprensiva di gadget di incremento, decremento e cancellazione
-    */
-    const createCartItem = (product) => {
+    const createCartItem = (product, line) => {
         const item = document.createElement('article');
-        const price = Number(getText(product, 'prezzoUnitario'));
+        const price = Number(getText(product, 'prezzo'));
         item.className = 'item';
         item.dataset.price = price;
         item.dataset.name = getText(product, 'nome');
+        item.dataset.quantity = line.quantita || '1';
 
         const image = document.createElement('img');
         image.className = 'pic';
-        image.src = `/${getText(product, 'immagine')}`;
+        image.src = imageUrl(getText(product, 'immagine'));
         image.alt = getText(product, 'nome');
         image.loading = 'lazy';
 
@@ -57,7 +52,6 @@ document.addEventListener('DOMContentLoaded', () => {
         if (!description.textContent) description.hidden = true;
         const priceElement = document.createElement('b');
         priceElement.textContent = formatPrice(price);
-
         details.append(name, description, priceElement);
 
         const quantity = document.createElement('div');
@@ -67,17 +61,42 @@ document.addEventListener('DOMContentLoaded', () => {
         const input = document.createElement('input');
         input.type = 'number';
         input.min = '1';
-        input.value = getText(product, 'quantita') || '1';
-        input.dataset.product = getText(product, 'idProdotto');
-        input.addEventListener('change', () => {
-            updateTotal();
-            window.alert(`Quantità aggiornata: ${item.dataset.name} (${input.value})`);
+        input.value = line.quantita || '1';
+        input.dataset.product = line.prodottoId;
+        input.addEventListener('change', async () => {
+            const previousQuantity = Number(item.dataset.quantity);
+            const newQuantity = Number(input.value);
+
+            if (!Number.isInteger(newQuantity) || newQuantity < 1) {
+                input.value = previousQuantity;
+                return;
+            }
+
+            try {
+                const response = await fetch(
+                    `${linesEndpoint}/${encodeURIComponent(input.dataset.product)}`,
+                    {
+                        method: 'PATCH',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({ quantita: newQuantity })
+                    }
+                );
+                if (!response.ok) throw new Error('Aggiornamento non riuscito');
+
+                item.dataset.quantity = String(newQuantity);
+                updateTotal();
+                window.refreshCartCount?.();
+                window.alert(`Quantità aggiornata: ${item.dataset.name} (${newQuantity})`);
+            } catch (error) {
+                input.value = previousQuantity;
+                updateTotal();
+                window.alert('Impossibile aggiornare la quantità del prodotto.');
+            }
         });
 
-        /* gestione del controllo di incremento e decremento */
         const quantityControls = document.createElement('div');
         quantityControls.className = 'quantity-controls';
-        /* gestione del decremento */
+
         const decreaseButton = document.createElement('button');
         decreaseButton.type = 'button';
         decreaseButton.className = 'quantity-button';
@@ -90,7 +109,6 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
 
-        /* gestione del'incremento */
         const increaseButton = document.createElement('button');
         increaseButton.type = 'button';
         increaseButton.className = 'quantity-button';
@@ -100,36 +118,71 @@ document.addEventListener('DOMContentLoaded', () => {
             input.stepUp();
             input.dispatchEvent(new Event('change'));
         });
-        /* gestione del tasto di rimozione */
+
         const removeButton = document.createElement('button');
         removeButton.className = 'remove-item';
         removeButton.type = 'button';
         removeButton.innerHTML = '<svg class="trash-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7l1-3h4l1 3"/></svg>';
         removeButton.title = 'Rimuovi prodotto';
         removeButton.setAttribute('aria-label', `Rimuovi ${item.dataset.name}`);
-        removeButton.addEventListener('click', () => {
-            if (window.confirm(`Vuoi rimuovere "${item.dataset.name}" dal carrello?`)) {
+        removeButton.addEventListener('click', async () => {
+            if (!window.confirm(`Vuoi rimuovere "${item.dataset.name}" dal carrello?`)) return;
+
+            try {
+                const response = await fetch(
+                    `${linesEndpoint}/${encodeURIComponent(input.dataset.product)}`,
+                    { method: 'DELETE' }
+                );
+                if (!response.ok) throw new Error('Rimozione non riuscita');
+
                 item.remove();
                 updateTotal();
+                window.refreshCartCount?.();
+            } catch (error) {
+                window.alert('Impossibile rimuovere il prodotto dal carrello.');
             }
         });
+
         quantityControls.append(decreaseButton, input, increaseButton, removeButton);
         quantity.append(label, quantityControls);
-
         item.append(image, details, quantity);
         return item;
     };
 
-    /* fetch pr il caricamento a runtime del file carrello.xml*/
-    requestText('/xml/carrello.xml')
-        .then((xmlText) => {
-            const xml = new DOMParser().parseFromString(xmlText, 'application/xml');
-            if (xml.querySelector('parsererror')) throw new Error('XML non valido');
-            const products = [...xml.querySelectorAll('elemento')];
-            productsContainer.replaceChildren(...products.map(createCartItem));
+    const loadProduct = async (line) => {
+        const response = await fetch(`/api/prodotti/${encodeURIComponent(line.prodottoId)}`);
+        if (!response.ok) throw new Error(`Prodotto non disponibile: ${line.prodottoId}`);
+
+        const xmlText = await response.text();
+        const xml = new DOMParser().parseFromString(xmlText, 'application/xml');
+        if (xml.querySelector('parsererror')) throw new Error('XML non valido');
+        return { product: xml.querySelector('prodotto'), line };
+    };
+
+    fetch(linesEndpoint)
+        .then(async (response) => {
+            if (response.status === 401) {
+                throw new Error('Devi effettuare il login per vedere il carrello.');
+            }
+            if (!response.ok) throw new Error('Impossibile caricare il carrello.');
+            return response.json();
+        })
+        .then(async (lines) => {
+            if (lines.length === 0) {
+                productsContainer.textContent = 'Carrello vuoto';
+                updateTotal();
+                return;
+            }
+
+            const products = await Promise.all(lines.map(loadProduct));
+            productsContainer.replaceChildren(
+                ...products
+                    .filter(({ product }) => product)
+                    .map(({ product, line }) => createCartItem(product, line))
+            );
             updateTotal();
         })
-        .catch(() => {
-            productsContainer.textContent = 'Impossibile caricare i prodotti.';
+        .catch((error) => {
+            productsContainer.textContent = error.message || 'Impossibile caricare il carrello.';
         });
 });

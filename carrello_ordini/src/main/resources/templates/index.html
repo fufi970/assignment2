@@ -9,7 +9,10 @@
     <script th:src="@{/js/prodotti.js}" defer></script>
     <title>CasaViva - rendi la tua casa più accogliente</title>
 </head>
-<body data-page="index">
+<body data-page="index"
+      data-products-endpoint="/api/prodotti/random"
+      data-cart-lines-endpoint="/api/carrello/righe"
+      th:attr="data-products-image-base-url=${productsImageBaseUrl}">
 <div th:replace="~{fragments/header :: header}"></div>
 <main class="main">
     <div class="home-grid">
@@ -27,7 +30,7 @@
         </aside>
         <section>
             <div class="products-heading">
-                <h2 id="prodotti">Prodotti della categoria abbigliamento</h2>
+                <h2 id="prodotti">Prodotti selezionati dal catalogo</h2>
                 <button class="filter-button" type="button" aria-label="Ordina prodotti" aria-haspopup="dialog">
                     <span aria-hidden="true">☷</span>
                 </button>

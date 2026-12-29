@@ -11,16 +11,19 @@
 
 <main class="auth">
     <h1>Accedi</h1>
-    <form th:action="@{/index.html}" method="get">
+    <form th:action="@{/login}" th:object="${loginForm}" method="post">
         <div class="field">
             <label>Email</label>
-            <input name="email" type="email" required/>
+            <input th:field="*{email}" type="email" required/>
         </div>
         <div class="field">
             <label>Password</label>
-            <input name="password" type="password" required/>
+            <input th:field="*{password}" type="password" required/>
         </div>
         <button>Accedi</button>
+        <div class="registration-message error" th:if="${loginError != null}">
+            <p th:text="${loginError}"></p>
+        </div>
     </form>
     <p class="registration-message success" th:if="${registrationMessage != null}"
        th:text="${registrationMessage}"></p>

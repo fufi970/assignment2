@@ -1,12 +1,32 @@
-/*
-    non appena vie aggiunto un prodotto al carrello viene simulata
-    la notifica de il numero di prodotti distinti inseriti nel carrello
-* */
-document.addEventListener('DOMContentLoaded', () => {
-    if (sessionStorage.getItem('cartHasItems') !== 'true') return;
+/* Mostra nell'header il numero reale di oggetti presenti nel carrello. */
+(function () {
+    const endpoint = '/api/carrello/righe';
 
-    document.querySelectorAll('.cart-count').forEach((count) => {
-        count.textContent = '4';
-        count.hidden = false;
-    });
-});
+    const renderCartCount = (lines) => {
+        const total = lines.reduce(
+            (sum, line) => sum + Number(line.quantita || 0),
+            0
+        );
+
+        document.querySelectorAll('.cart-count').forEach((count) => {
+            count.textContent = total > 0 ? String(total) : '';
+            count.hidden = total === 0;
+        });
+    };
+
+    const refreshCartCount = async () => {
+        try {
+            const response = await fetch(endpoint, { credentials: 'same-origin' });
+            if (!response.ok) {
+                renderCartCount([]);
+                return;
+            }
+            renderCartCount(await response.json());
+        } catch (error) {
+            renderCartCount([]);
+        }
+    };
+
+    window.refreshCartCount = refreshCartCount;
+    document.addEventListener('DOMContentLoaded', refreshCartCount);
+})();

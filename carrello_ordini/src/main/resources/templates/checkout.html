@@ -8,43 +8,45 @@
     <script th:src="@{/js/checkout.js}" defer></script>
     <title>Checkout - CasaViva</title>
 </head>
-<body>
+<body data-checkout-endpoint="/api/checkout">
 <div th:replace="~{fragments/header :: header}"></div>
-<script th:src="@{/js/cart-notification.js}" defer></script>
 <main class="main">
     <h1>Checkout</h1>
-    <form th:action="@{/index.html}" method="get">
+    <form id="checkout" method="post">
         <h2>Indirizzo di spedizione</h2>
         <div class="field-row">
             <div class="field">
-                <label>Nome *</label>
-                <input required/>
+                <label for="nome">Nome *</label>
+                <input id="nome" name="nome" required/>
             </div>
             <div class="field">
-                <label>Cognome *</label>
-                <input required/>
+                <label for="cognome">Cognome *</label>
+                <input id="cognome" name="cognome" required/>
             </div>
         </div>
         <div class="field">
-            <label>Indirizzo *</label>
-            <input required/>
+            <label for="indirizzo">Indirizzo *</label>
+            <input id="indirizzo" name="indirizzo" required/>
         </div>
         <div class="field-row">
             <div class="field">
-                <label>Città *</label>
-                <input required/>
+                <label for="citta">Città *</label>
+                <input id="citta" name="citta" required/>
             </div>
             <div class="field">
-                <label>CAP *</label>
-                <input pattern="[0-9]{5}" required/>
+                <label for="cap">CAP *</label>
+                <input id="cap" name="cap" pattern="[0-9]{5}" required/>
             </div>
         </div>
         <h2>Pagamento</h2>
-        <label><input type="radio" name="pagamento" checked/> Carta</label>
-        <label><input type="radio" name="pagamento"/> Contrassegno</label>
+        <label><input type="radio" name="pagamento" value="CARTA" checked/> Carta</label>
+        <label><input type="radio" name="pagamento" value="CONTRASSEGNO"/> Contrassegno</label>
         <p><button>Conferma checkout</button></p>
-        <div class="confirm">
-            Acquisto confermato. <a th:href="@{/index.html}">Continua a fare acquisti</a>
+        <div class="confirm" hidden>
+            <p>Acquisto confermato.</p>
+            <p>Numero ordine: <strong data-order-number></strong></p>
+            <p>Totale: <strong data-order-total></strong></p>
+            <a th:href="@{/index.html}">Continua a fare acquisti</a>
         </div>
     </form>
 </main>

@@ -78,4 +78,8 @@ public class Utente {
         return email;
     }
 
+    public String getPasswordHash() {
+        return passwordHash;
+    }
+
 }

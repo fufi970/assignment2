@@ -7,8 +7,18 @@ document.addEventListener('DOMContentLoaded', () => {
 
     if (!filterButton || !filterDialog || !products) return;
 
-    /* legge il contenuto di un elemento xml */
+    const productsEndpoint = document.body.dataset.productsEndpoint || '/api/prodotti/random';
+    const cartLinesEndpoint = document.body.dataset.cartLinesEndpoint || '/api/carrello/righe';
+    const productsImageBaseUrl = document.body.dataset.productsImageBaseUrl || window.location.origin;
+    let productsData = [];
+
+    /* legge il contenuto di un elemento XML */
     const getText = (product, field) => product.querySelector(field)?.textContent.trim() ?? '';
+
+    const imageUrl = (path) => {
+        if (!path) return '';
+        return new URL(path, productsImageBaseUrl).toString();
+    };
 
     /* filtra i prodotti in base al testo cercato, considerando nome, descrizione e marca. */
     const applySearch = (value = '') => {
@@ -53,7 +63,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         const image = document.createElement('img');
         image.className = 'pic';
-        image.src = `/${getText(product, 'immagine')}`;
+        image.src = imageUrl(getText(product, 'immagine'));
         image.alt = name;
         image.width = 720;
         image.height = 720;
@@ -95,39 +105,43 @@ document.addEventListener('DOMContentLoaded', () => {
         return article;
     };
 
-    /* struttura dati per gestire le categorie */
-    const categoryFiles = {
-        elettronica: 'elettronica.xml',
-        libri: 'libri.xml',
-        abbigliamento: 'abbigliamento.xml',
-        lampade: 'lampade.xml',
-        decorazioni: 'decorazioni.xml',
-        sedute: 'sedute.xml',
-        tessili: 'tessili.xml'
+    const renderProducts = (category = '') => {
+        const categoryLabel = category || 'selezionati dal catalogo';
+        if (productsTitle) productsTitle.textContent = category
+            ? `Prodotti della categoria ${category}`
+            : `Prodotti ${categoryLabel}`;
+
+        const filteredProducts = category
+            ? productsData.filter((product) => getText(product, 'categoria').toLowerCase() === category)
+            : productsData;
+
+        products.replaceChildren(...filteredProducts.map(createProductCard));
+        if (filteredProducts.length === 0) {
+            const message = document.createElement('p');
+            message.className = 'products-status';
+            message.textContent = 'Nessun prodotto disponibile per questa categoria.';
+            products.append(message);
+        }
+        applySearch(document.querySelector('.search input')?.value ?? '');
     };
 
-    /*
-    caruca i prodotti della categoria selezionata e aggiorna pure il titolo del pannello
-    */
-
-    const loadProducts = (file) => {
-        const category = file.replace('.xml', '');
-        if (productsTitle) productsTitle.textContent = `Prodotti della categoria ${category}`;
+    const loadProducts = (endpoint, category = '') => {
         products.textContent = 'Caricamento prodotti...';
-        return requestText(`/xml/${file}`)
-        .then((xmlText) => {
-            const xml = new DOMParser().parseFromString(xmlText, 'application/xml');
-            if (xml.querySelector('parsererror')) throw new Error('XML non valido');
-            const productsData = [...xml.querySelectorAll('prodotto')];
-            products.replaceChildren(...productsData.map(createProductCard));
-            applySearch(document.querySelector('.search input')?.value ?? '');
-        })
-        .catch(() => {
-            products.textContent = 'Impossibile caricare i prodotti.';
-        });
+        return requestText(endpoint)
+            .then((xmlText) => {
+                const xml = new DOMParser().parseFromString(xmlText, 'application/xml');
+                if (xml.querySelector('parsererror')) throw new Error('XML non valido');
+                productsData = [...xml.querySelectorAll('prodotto')];
+                renderProducts(category);
+            })
+            .catch(() => {
+                products.textContent = category
+                    ? `Impossibile caricare i prodotti della categoria ${category}.`
+                    : 'Impossibile caricare i prodotti dal catalogo.';
+            });
     };
 
-    loadProducts('abbigliamento.xml');
+    loadProducts(productsEndpoint);
 
     /* ascolta gli eventi sul campo della ricarca e passa il valore ad aookysearch() */
     if (window.jQuery) {
@@ -151,8 +165,9 @@ document.addEventListener('DOMContentLoaded', () => {
             event.preventDefault();
             const searchInput = document.querySelector('.search input');
             if (searchInput) searchInput.value = '';
-            const file = categoryFiles[this.dataset.category];
-            if (file) loadProducts(file);
+            const category = this.dataset.category;
+            const categoryEndpoint = `/api/prodotti?categoria=${encodeURIComponent(category)}`;
+            loadProducts(categoryEndpoint, category);
             document.querySelector('#prodotti').scrollIntoView({ behavior: 'smooth' });
     });
 
@@ -191,7 +206,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         $('#product-dialog-title').text(`${product.dataset.name} (${product.dataset.brand})`);
         $('#product-dialog-image')
-            .attr('src', `/${product.dataset.image}`)
+            .attr('src', imageUrl(product.dataset.image))
             .attr('alt', product.dataset.name);
         $('#product-dialog-message').text(product.dataset.description);
         $('#product-dialog-price').text(`Prezzo: € ${Number(product.dataset.price).toFixed(2).replace('.', ',')}`);
@@ -201,25 +216,54 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     $(document).on('click', '.product-dialog-close', closeProductDialog);
-    /* aggiorna il contatore del carrello e salva lo stato nella sessione */
+    /* aggiorna il contatore leggendo il carrello persistito */
     const updateCartNotification = () => {
-        $('.cart-count').text('4').prop('hidden', false);
-        sessionStorage.setItem('cartHasItems', 'true');
+        window.refreshCartCount?.();
     };
 
     /* mostra la conferma dopo l'aggiunta di un prodotto al carrello */
-    const addProductToCart = (product) => {
-        // In futuro questa funzione potrà essere sostituita da una richiesta AJAX.
-        alert(`Prodotto aggiunto al carrello: ${product.dataset.name} (ID: ${product.dataset.id})`);
-        updateCartNotification();
+    const addProductToCart = async (product) => {
+        try {
+            const response = await fetch(cartLinesEndpoint, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ prodottoId: product.dataset.id })
+            });
+
+            let message = '';
+            try {
+                const body = await response.json();
+                message = body.detail || body.message || '';
+            } catch (ignored) {
+                // La risposta può non contenere JSON, ad esempio in caso di errore generico.
+            }
+
+            if (response.status === 409) {
+                alert('Il prodotto è già presente nel carrello.');
+                return;
+            }
+
+            if (response.status === 401) {
+                alert('Devi effettuare il login prima di aggiungere prodotti al carrello.');
+                return;
+            }
+
+            if (!response.ok) {
+                alert(message || 'Impossibile aggiungere il prodotto al carrello.');
+                return;
+            }
+
+            alert(`Prodotto aggiunto al carrello: ${product.dataset.name}`);
+            updateCartNotification();
+        } catch (error) {
+            alert('Impossibile contattare il servizio del carrello.');
+        }
     };
 
     $(document).on('click', 'button[data-modal="cart"]', function () {
         const product = this.closest('.product');
         if (product) addProductToCart(product);
     });
-
-    if (sessionStorage.getItem('cartHasItems') === 'true') updateCartNotification();
 
     $productDialog.on('click', function (event) {
         if (event.target === this) closeProductDialog();
