@@ -38,6 +38,7 @@
                         <tr><th scope="row">ID</th><td><c:out value="${prodotto.id}" /></td></tr>
                         <tr><th scope="row">Descrizione</th><td><c:out value="${prodotto.descrizione}" /></td></tr>
                         <tr><th scope="row">Marca</th><td><c:out value="${prodotto.marca}" /></td></tr>
+                        <tr><th scope="row">Categoria</th><td><c:out value="${prodotto.categoria}" /></td></tr>
                         <tr><th scope="row">Prezzo</th><td><c:out value="${prodotto.prezzo}" /> €</td></tr>
                         <tr><th scope="row">Disponibilità</th><td><c:out value="${prodotto.disponibilita}" /></td></tr>
                         </tbody>

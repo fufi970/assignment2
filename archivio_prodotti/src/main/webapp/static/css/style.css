@@ -12,6 +12,19 @@ body {
   color: var(--ink);
   background: #fff;
 }
+.status-main { max-width: 800px; }
+.status-list { display: grid; gap: 12px; margin-top: 24px; }
+.status-row { display: grid; grid-template-columns: 18px 1fr auto; gap: 12px; align-items: center; padding: 18px; border: 1px solid #dbe3eb; border-radius: 8px; background: var(--pale); }
+.status-led { width: 14px; height: 14px; border-radius: 50%; display: inline-block; }
+.status-ok { background: #20a34a; box-shadow: 0 0 0 3px #c9f0d4; }
+.status-ko { background: #d92d20; box-shadow: 0 0 0 3px #ffd6d2; }
+.dashboard-card strong { display: block; margin-top: 10px; font-size: 2rem; }
+.metric-ok { color: #16883b; }
+.metric-ko { color: #c62828; }
+.dashboard-section { margin-top: 28px; }
+.category-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; }
+.category-card { padding: 18px; border: 1px solid #dbe3eb; border-radius: 8px; background: var(--pale); }
+.category-card strong { display: block; margin-top: 8px; font-size: 1.6rem; color: var(--blue); }
 a {
   color: inherit;
 }

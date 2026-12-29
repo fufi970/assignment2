@@ -13,7 +13,6 @@
     <nav aria-label="Menu principale">
         <a class="${param.evidenzia == 'home' ? 'active' : ''}" href="${pageContext.request.contextPath}/">Home</a>
         <a class="${param.evidenzia == 'prodotti' ? 'active' : ''}" href="${pageContext.request.contextPath}/prodotti">Gestione prodotti</a>
-        <a href="${pageContext.request.contextPath}/marche">Gestione marche</a>
         <a href="${pageContext.request.contextPath}/dashboard">Dashboard prodotti e vendite</a>
         <a href="${pageContext.request.contextPath}/status">Stato sistema</a>
     </nav>

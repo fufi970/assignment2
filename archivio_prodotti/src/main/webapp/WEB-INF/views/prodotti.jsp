@@ -33,11 +33,11 @@
                 <div class="field-row">
                     <div class="field">
                         <label for="nome">Nome o descrizione prodotto</label>
-                        <input id="nome" name="nome" pattern=".*\S.*">
+                    <input id="nome" name="nome" pattern=".*\S.*" value="${requestScope.nome}">
                     </div>
                     <div class="field">
                         <label for="marca">Marca</label>
-                        <input id="marca" name="marca" pattern=".*\S.*">
+                    <input id="marca" name="marca" pattern=".*\S.*" value="${requestScope.marca}">
                     </div>
                 </div>
             <!--div class="field">
@@ -45,8 +45,8 @@
                 <input id="prezzo" name="prezzo" type="number" min="0" step="0.01" required>
             </div-->
                 <div class="field-row">Disponibilit&agrave;
-                    <label><input type="checkbox" name="disponibilita" value="Disponibile" checked> Disponibile</label>
-                    <label><input type="checkbox" name="disponibilita" value="Non disponibile" checked> Non disponibile</label>
+                    <label><input type="checkbox" name="disponibilita" value="Disponibile" ${requestScope.disponibileSelezionato ? 'checked' : ''}> Disponibile</label>
+                    <label><input type="checkbox" name="disponibilita" value="Non disponibile" ${requestScope.nonDisponibileSelezionato ? 'checked' : ''}> Non disponibile</label>
                 </div>
             </fieldset>
             <div class="product-search-actions">
@@ -85,6 +85,7 @@
                         <th scope="col">Descrizione</th>
                         <th scope="col">Prezzo</th>
                         <th scope="col">Marca</th>
+                        <th scope="col">Categoria</th>
                         <th scope="col">Immagine</th>
                         <th scope="col">Disponibilità</th>
                         <th scope="col">Azioni</th>
@@ -94,7 +95,7 @@
                 <c:choose>
                     <c:when test="${empty requestScope.prodotti}">
                         <tr>
-                            <td colspan="8">
+                            <td colspan="9">
                                 Nessun prodotto trovato.
                             </td>
                         </tr>
@@ -120,6 +121,9 @@
                                 </td>
                                 <td>
                                     <c:out value="${prodotto.marca}" />
+                                </td>
+                                <td>
+                                    <c:out value="${prodotto.categoria}" />
                                 </td>
                                 <td>
                                     <c:if test="${not empty prodotto.immagine}">

@@ -7,6 +7,7 @@ services:
     volumes:
       - ./config/mongodb.properties:/run/secrets/mongodb.properties:ro
       - ./config/admin.properties:/run/secrets/admin.properties:ro
+      - ./config/status.properties:/run/secrets/status.properties:ro
     networks:
       - default
       - mongo-network

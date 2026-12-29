@@ -2,6 +2,7 @@ package it.fufitech.repository;
 
 import com.mongodb.client.MongoCollection;
 import com.mongodb.client.MongoDatabase;
+import com.mongodb.client.model.Aggregates;
 import com.mongodb.client.model.Filters;
 import com.mongodb.client.model.Updates;
 import it.fufitech.config.MongoClientProvider;
@@ -31,6 +32,7 @@ public class ProdottoRepository {
             String id,
             String nome,
             String marca,
+            String categoria,
             String[] disponibilita
     ) {
         List<Bson> criteri = new ArrayList<>();
@@ -60,6 +62,10 @@ public class ProdottoRepository {
             ));
         }
 
+        if (categoria != null && !categoria.isBlank()) {
+            criteri.add(Filters.regex("categoria", "^" + regexEscape(categoria.trim()) + "$", "i"));
+        }
+
         if (disponibilita != null && disponibilita.length > 0) {
             criteri.add(Filters.in("disponibilita", disponibilita));
         }
@@ -82,12 +88,41 @@ public class ProdottoRepository {
         return document == null ? null : toProdotto(document);
     }
 
+    public List<Prodotto> cercaGlobale(String query) {
+        List<Prodotto> prodotti = new ArrayList<>();
+        if (query == null || query.isBlank()) return prodotti;
+
+        String valore = regexEscape(query.trim());
+        Bson filtro = Filters.or(
+                Filters.regex("nome", ".*" + valore + ".*", "i"),
+                Filters.regex("descrizione", ".*" + valore + ".*", "i"),
+                Filters.regex("marca", ".*" + valore + ".*", "i"),
+                Filters.regex("categoria", ".*" + valore + ".*", "i")
+        );
+        for (Document document : collection.find(filtro)) {
+            prodotti.add(toProdotto(document));
+        }
+        return prodotti;
+    }
+
+    public List<Prodotto> casuali(int quantita) {
+        List<Prodotto> prodotti = new ArrayList<>();
+
+        for (Document document : collection.aggregate(
+                List.of(Aggregates.sample(quantita)))) {
+            prodotti.add(toProdotto(document));
+        }
+
+        return prodotti;
+    }
+
     public void inserisci(Prodotto prodotto) {
         Document document = new Document("_id", prodotto.getId())
                 .append("nome", prodotto.getNome())
                 .append("descrizione", prodotto.getDescrizione())
                 .append("prezzo", prodotto.getPrezzo())
                 .append("marca", prodotto.getMarca())
+                .append("categoria", prodotto.getCategoria())
                 .append("immagine", prodotto.getImmagine())
                 .append("disponibilita", prodotto.getDisponibilita());
         collection.insertOne(document);
@@ -101,6 +136,7 @@ public class ProdottoRepository {
                         Updates.set("descrizione", prodotto.getDescrizione()),
                         Updates.set("prezzo", prodotto.getPrezzo()),
                         Updates.set("marca", prodotto.getMarca()),
+                        Updates.set("categoria", prodotto.getCategoria()),
                         Updates.set("immagine", prodotto.getImmagine()),
                         Updates.set("disponibilita", prodotto.getDisponibilita())
                 )
@@ -119,6 +155,7 @@ public class ProdottoRepository {
         prodotto.setDescrizione(document.getString("descrizione"));
         prodotto.setPrezzo(document.getDouble("prezzo"));
         prodotto.setMarca(document.getString("marca"));
+        prodotto.setCategoria(document.getString("categoria"));
         prodotto.setImmagine(document.getString("immagine"));
         prodotto.setDisponibilita(
                 document.getString("disponibilita")

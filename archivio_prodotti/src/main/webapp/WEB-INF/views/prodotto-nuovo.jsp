@@ -12,6 +12,7 @@
             <div class="field"><label for="nome">Nome *</label><input id="nome" name="nome" required maxlength="120"></div>
             <div class="field"><label for="descrizione">Descrizione</label><textarea id="descrizione" name="descrizione" rows="4"></textarea></div>
             <div class="field-row"><div class="field"><label for="prezzo">Prezzo (€) *</label><input id="prezzo" name="prezzo" type="number" min="0" step="0.01" required></div><div class="field"><label for="marca">Marca</label><input id="marca" name="marca"></div></div>
+            <div class="field"><label for="categoria">Categoria</label><input id="categoria" name="categoria" maxlength="80"></div>
             <div class="field"><label for="disponibilita">Disponibilità</label><select id="disponibilita" name="disponibilita"><option>Disponibile</option><option>Non disponibile</option></select></div>
             <div class="field"><label for="immagine">Immagine</label><input id="immagine" name="immagine" type="file" accept="image/jpeg,image/png,image/gif,image/webp"><small>Massimo 5 MB.</small></div>
             <div><button type="submit">Salva prodotto</button> <a class="btn" href="${pageContext.request.contextPath}/prodotti">Annulla</a></div>

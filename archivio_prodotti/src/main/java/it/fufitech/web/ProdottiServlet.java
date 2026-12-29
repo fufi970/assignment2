@@ -69,27 +69,31 @@ public class ProdottiServlet extends HttpServlet {
         }
 
         String id = parametro(request, "id");
+        String query = parametro(request, "q");
         String nome = parametro(request, "nome");
         String marca = parametro(request, "marca");
+        String categoria = parametro(request, "categoria");
         String[] disponibilita =
                 request.getParameterValues("disponibilita");
 
         try {
-            List<Prodotto> prodotti = repository.cerca(
-                    id,
-                    nome,
-                    marca,
-                    disponibilita
-            );
+            List<Prodotto> prodotti = query != null && !query.isBlank()
+                    ? repository.cercaGlobale(query)
+                    : repository.cerca(id, nome, marca, categoria, disponibilita);
 
             request.setAttribute("prodotti", prodotti);
             request.setAttribute("productId", id);
             request.setAttribute("nome", nome);
             request.setAttribute("marca", marca);
+            request.setAttribute("query", query);
             request.setAttribute(
                     "disponibilita",
                     disponibilita
             );
+            request.setAttribute("disponibileSelezionato",
+                    disponibilita == null || contiene(disponibilita, "Disponibile"));
+            request.setAttribute("nonDisponibileSelezionato",
+                    disponibilita == null || contiene(disponibilita, "Non disponibile"));
         } catch (IllegalArgumentException exception) {
             response.setStatus(
                     HttpServletResponse.SC_BAD_REQUEST
@@ -117,6 +121,13 @@ public class ProdottiServlet extends HttpServlet {
         ).forward(request, response);
     }
 
+    private boolean contiene(String[] valori, String valore) {
+        for (String elemento : valori) {
+            if (valore.equals(elemento)) return true;
+        }
+        return false;
+    }
+
     private void nuovo(HttpServletRequest request, HttpServletResponse response)
             throws IOException, ServletException {
         if (!autorizzato(request, response)) return;
@@ -129,6 +140,7 @@ public class ProdottiServlet extends HttpServlet {
         String nome = parametro(request, "nome");
         String descrizione = parametro(request, "descrizione");
         String marca = parametro(request, "marca");
+        String categoria = parametro(request, "categoria");
         String disponibilita = parametro(request, "disponibilita");
         String prezzoTesto = parametro(request, "prezzo");
         if (nome == null || prezzoTesto == null) {
@@ -171,6 +183,7 @@ public class ProdottiServlet extends HttpServlet {
         prodotto.setDescrizione(descrizione);
         prodotto.setPrezzo(prezzo);
         prodotto.setMarca(marca);
+        prodotto.setCategoria(categoria);
         prodotto.setImmagine(percorsoImmagine);
         prodotto.setDisponibilita(disponibilita == null ? "Disponibile" : disponibilita);
         repository.inserisci(prodotto);
@@ -242,6 +255,7 @@ public class ProdottiServlet extends HttpServlet {
         prodotto.setDescrizione(parametro(request, "descrizione"));
         prodotto.setPrezzo(prezzo);
         prodotto.setMarca(parametro(request, "marca"));
+        prodotto.setCategoria(parametro(request, "categoria"));
         prodotto.setDisponibilita(parametro(request, "disponibilita"));
         prodotto.setImmagine(immagine);
         repository.aggiorna(prodotto);

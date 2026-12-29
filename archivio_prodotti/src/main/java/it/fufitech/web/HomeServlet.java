@@ -22,15 +22,5 @@ public class HomeServlet extends HttpServlet {
         }
 
         request.getRequestDispatcher("/WEB-INF/views/home.jsp").forward(request, response);
-        /*
-        response.setContentType("text/html;charset=UTF-8");
-        response.getWriter().println("""
-            <html>
-              <body>
-                <h1>Applicazione Jakarta EE funzionante</h1>
-                <p>Server: Apache Tomcat bis</p>
-              </body>
-            </html>
-            """);*/
     }
 }

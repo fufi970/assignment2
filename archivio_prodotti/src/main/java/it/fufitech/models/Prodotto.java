@@ -9,6 +9,7 @@ public class Prodotto {
     private String descrizione;
     private Double prezzo;
     private String marca;
+    private String categoria;
     private String immagine;
     private String disponibilita;
 
@@ -50,6 +51,14 @@ public class Prodotto {
 
     public void setMarca(String marca) {
         this.marca = marca;
+    }
+
+    public String getCategoria() {
+        return categoria;
+    }
+
+    public void setCategoria(String categoria) {
+        this.categoria = categoria;
     }
 
     public String getImmagine() {

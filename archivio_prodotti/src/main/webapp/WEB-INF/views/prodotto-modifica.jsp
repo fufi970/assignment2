@@ -14,6 +14,7 @@
             <div class="field"><label for="nome">Nome *</label><input id="nome" name="nome" value="${prodotto.nome}" required maxlength="120"></div>
             <div class="field"><label for="descrizione">Descrizione</label><textarea id="descrizione" name="descrizione" rows="4"><c:out value="${prodotto.descrizione}" /></textarea></div>
             <div class="field-row"><div class="field"><label for="prezzo">Prezzo (€) *</label><input id="prezzo" name="prezzo" type="number" min="0" step="0.01" value="${prodotto.prezzo}" required></div><div class="field"><label for="marca">Marca</label><input id="marca" name="marca" value="${prodotto.marca}"></div></div>
+            <div class="field"><label for="categoria">Categoria</label><input id="categoria" name="categoria" value="${prodotto.categoria}" maxlength="80"></div>
             <div class="field"><label for="disponibilita">Disponibilità</label><select id="disponibilita" name="disponibilita"><option ${prodotto.disponibilita == 'Disponibile' ? 'selected' : ''}>Disponibile</option><option ${prodotto.disponibilita == 'Non disponibile' ? 'selected' : ''}>Non disponibile</option></select></div>
             <div class="field"><label for="immagine">Sostituisci immagine</label><input id="immagine" name="immagine" type="file" accept="image/jpeg,image/png,image/gif,image/webp"><small>Lascia vuoto per mantenere l'immagine attuale. Massimo 5 MB.</small></div>
             <div class="product-edit-actions">

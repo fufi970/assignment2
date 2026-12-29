@@ -19,15 +19,10 @@
         <section class="dashboard-cards" aria-label="Riepilogo catalogo">
             <article class="dashboard-card"><strong>Prodotti</strong><a
                     href="${pageContext.request.contextPath}/prodotti">Visualizza elenco →</a></article>
-            <article class="dashboard-card"><strong>Gestione Marche</strong><a
-                    href="${pageContext.request.contextPath}/prodotti/nuovo">Visualizza elenco</a></article>
+            <article class="dashboard-card"><strong>Stato sistema</strong><a
+                    href="${pageContext.request.contextPath}/status/">Visualizza stato sistema →</a></article>
             <article class="dashboard-card"><strong>Dashboard prodotti</strong><a
                     href="${pageContext.request.contextPath}/status">Stato prodotti →</a></article>
-        </section>
-        <section class="dashboard-cards" aria-label="Riepilogo catalogo">
-            <article class="dashboard-card"><strong>Stato sistema</strong><a
-                    href="${pageContext.request.contextPath}/prodotti/">Visualizza stato sistema →</a></article>
-        </section>
     </main>
 </div>
 <!-- FOOTER -->
